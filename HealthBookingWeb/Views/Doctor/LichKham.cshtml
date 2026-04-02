@@ -1,0 +1,140 @@
+﻿@model List<HealthBookingWeb.Models.Booking>
+
+<h2 class="mb-4">📆 Lịch khám của tôi</h2>
+
+@{
+    var now = DateTime.Now;
+    var today = now.Date;
+
+    var todayBookings = Model.Where(b =>
+    {
+        var startTime = DateTime.Parse(b.Schedule.TimeSlot.Split("-")[0].Trim());
+        var fullDateTime = b.Schedule.Date.Date.Add(startTime.TimeOfDay);
+        return fullDateTime.Date == today;
+    }).ToList();
+
+    var upcomingBookings = Model.Where(b =>
+    {
+        var startTime = DateTime.Parse(b.Schedule.TimeSlot.Split("-")[0].Trim());
+        var fullDateTime = b.Schedule.Date.Date.Add(startTime.TimeOfDay);
+        return fullDateTime > now && fullDateTime.Date > today;
+    }).ToList();
+
+    var pastBookings = Model.Where(b =>
+    {
+        var startTime = DateTime.Parse(b.Schedule.TimeSlot.Split("-")[0].Trim());
+        var fullDateTime = b.Schedule.Date.Date.Add(startTime.TimeOfDay);
+        return fullDateTime < now && fullDateTime.Date < today;
+    }).ToList();
+}
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Bạn không có lịch khám nào.</div>
+}
+else
+{
+    <!-- 🟡 LỊCH HÔM NAY -->
+    <h4 class="mt-4 text-warning">🟡 Lịch hôm nay</h4>
+    @if (!todayBookings.Any())
+    {
+        <div class="alert alert-secondary">Không có lịch nào hôm nay.</div>
+    }
+    else
+    {
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Bệnh nhân</th>
+                    <th>Ngày</th>
+                    <th>Giờ</th>
+                    <th>Hình thức</th>
+                    <th>Trạng thái</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var booking in todayBookings)
+                {
+                    var startTime = TimeSpan.Parse(booking.Schedule.TimeSlot.Split("-")[0].Trim());
+var fullDateTime = booking.Schedule.Date.Date + startTime;
+
+                    var status = fullDateTime > now ? "🟢 Chưa khám" : "⚪ Đã khám";
+
+                    <tr>
+                        <td>@booking.User.FullName</td>
+                        <td>@booking.Schedule.Date.ToString("dd/MM/yyyy")</td>
+                        <td>@booking.Schedule.TimeSlot</td>
+                        <td>@booking.AppointmentType</td>
+                        <td>@status</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+
+    <!-- 🟢 LỊCH SẮP TỚI -->
+    <h4 class="mt-4 text-success">🟢 Lịch sắp tới</h4>
+    @if (!upcomingBookings.Any())
+    {
+        <div class="alert alert-secondary">Không có lịch khám sắp tới.</div>
+    }
+    else
+    {
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Bệnh nhân</th>
+                    <th>Ngày</th>
+                    <th>Giờ</th>
+                    <th>Hình thức</th>
+                    <th>Trạng thái</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var booking in upcomingBookings)
+                {
+                    <tr>
+                        <td>@booking.User.FullName</td>
+                        <td>@booking.Schedule.Date.ToString("dd/MM/yyyy")</td>
+                        <td>@booking.Schedule.TimeSlot</td>
+                        <td>@booking.AppointmentType</td>
+                        <td>🟢 Sắp tới</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+
+    <!-- ⚪ LỊCH ĐÃ QUA -->
+    <h4 class="mt-4 text-secondary">⚪ Lịch đã qua</h4>
+    @if (!pastBookings.Any())
+    {
+        <div class="alert alert-secondary">Không có lịch nào đã qua.</div>
+    }
+    else
+    {
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Bệnh nhân</th>
+                    <th>Ngày</th>
+                    <th>Giờ</th>
+                    <th>Hình thức</th>
+                    <th>Trạng thái</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var booking in pastBookings)
+                {
+                    <tr>
+                        <td>@booking.User.FullName</td>
+                        <td>@booking.Schedule.Date.ToString("dd/MM/yyyy")</td>
+                        <td>@booking.Schedule.TimeSlot</td>
+                        <td>@booking.AppointmentType</td>
+                        <td>⚪ Đã khám</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+}

@@ -1,0 +1,59 @@
+﻿@model List<HealthBookingWeb.Models.PatientProfile>
+@inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor
+
+@{
+    ViewData["Title"] = "Dashboard - Quản lý Hồ sơ Bệnh nhân";
+    var searchValue = HttpContextAccessor.HttpContext?.Request.Query["search"].ToString();
+}
+
+<h2 class="mb-4">📋 Dashboard - Quản lý Hồ sơ Bệnh nhân</h2>
+
+<!-- 🔍 FORM TÌM KIẾM -->
+<form method="get" class="row mb-4">
+    <div class="col-md-4">
+        <input type="text" name="search" value="@searchValue" class="form-control" placeholder="🔍 Tìm theo tên bệnh nhân..." />
+    </div>
+    <div class="col-md-2">
+        <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+    </div>
+</form>
+
+<!-- 📝 DANH SÁCH HỒ SƠ -->
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Họ tên</th>
+            <th>Giới tính</th>
+            <th>Ngày sinh</th>
+            <th>Địa chỉ</th>
+            <th>Số điện thoại</th>
+            <th>Tiền sử bệnh</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (!Model.Any())
+        {
+            <tr>
+                <td colspan="7" class="text-center text-muted">Không tìm thấy hồ sơ nào.</td>
+            </tr>
+        }
+        else
+        {
+            @foreach (var profile in Model)
+            {
+                <tr>
+                    <td>@profile.User.FullName</td>
+                    <td>@profile.Gender</td>
+                    <td>@profile.DateOfBirth.ToString("dd/MM/yyyy")</td>
+                    <td>@profile.Address</td>
+                    <td>@profile.PhoneNumber</td>
+                    <td>@profile.MedicalHistory</td>
+                    <td>
+                        <a class="btn btn-sm btn-primary" asp-action="Edit" asp-route-id="@profile.PatientProfileId">Chỉnh sửa</a>
+                    </td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>

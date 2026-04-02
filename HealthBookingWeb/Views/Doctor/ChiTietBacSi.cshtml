@@ -1,0 +1,26 @@
+﻿@model HealthBookingWeb.Models.DoctorProfile
+@{
+    ViewData["Title"] = "Hồ sơ bác sĩ";
+}
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-4 text-center">
+            <img src="@Url.Content(Model.Images ?? "~/images/default-doctor.jpg")" class="rounded-circle shadow" style="width:200px; height:200px; object-fit:cover;" />
+
+        </div>
+        <div class="col-md-8">
+            <h2>@Model.User.FullName</h2>
+            <p><strong>Chuyên khoa:</strong> @Model.Specialty.Name</p>
+            <p><strong>Kinh nghiệm:</strong> @Model.ExperienceYears năm</p>
+            <p>@Model.Bio</p>
+        </div>
+        <div class="mt-4">
+            <a asp-controller="Doctor"
+               asp-action="Book"
+               asp-route-doctorId="@Model.DoctorProfileId"
+               class="btn btn-success">
+                📅 Đặt lịch khám
+            </a>
+        </div>
+    </div>
+</div>

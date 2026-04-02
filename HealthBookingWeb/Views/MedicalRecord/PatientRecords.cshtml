@@ -1,0 +1,40 @@
+﻿@model List<HealthBookingWeb.Models.MedicalRecord>
+@{
+    ViewData["Title"] = "📄 Bệnh án bệnh nhân";
+    var patient = ViewBag.Patient as HealthBookingWeb.Models.User;
+}
+
+<h2 class="mb-3">📄 Bệnh án của: <strong>@patient?.FullName</strong></h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Bệnh nhân này chưa có bệnh án nào.</div>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Ngày tạo</th>
+                
+                <th>Chẩn đoán</th>
+                <th>Triệu chứng</th>
+                
+                <th>Thuốc</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var record in Model)
+            {
+                <tr>
+                    <td>@record.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                    
+                    <td>@record.Diagnosis</td>
+                    <td>@record.Symptoms</td>
+                    
+                    <td>@record.Medicines</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

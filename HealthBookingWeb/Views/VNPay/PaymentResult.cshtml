@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "Kết quả thanh toán";
+}
+
+<div class="container mt-5 d-flex justify-content-center">
+    <div class="card shadow-sm p-4" style="max-width: 500px; width: 100%;">
+        @if (TempData["Status"]?.ToString() == "success")
+        {
+            <div class="text-center">
+                <h2 class="text-success mb-3">✅ Thanh toán thành công</h2>
+                <hr />
+                <p><strong>Bác sĩ:</strong> @TempData["Doctor"]</p>
+                <p><strong>Ngày khám:</strong> @TempData["Date"]</p>
+                <p><strong>Giờ:</strong> @TempData["Time"]</p>
+                <p><strong>Số tiền:</strong> @TempData["Amount"]</p>
+                <a class="btn btn-primary mt-3" href="/Home/LichDaDat">Xem lịch đã đặt</a>
+            </div>
+        }
+        else
+        {
+            <div class="text-center">
+                <h2 class="text-danger mb-3">❌ Thanh toán thất bại</h2>
+                <p>Vui lòng thử lại hoặc chọn hình thức khác.</p>
+                <a class="btn btn-secondary mt-3" href="/">Quay về trang chủ</a>
+            </div>
+        }
+    </div>
+</div>

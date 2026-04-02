@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Xác nhận đặt lịch";
+}
+
+<div class="container mt-5 text-center">
+    <h2 class="text-success mb-3">✅ Đặt lịch thành công!</h2>
+    <p><strong>Bác sĩ:</strong> @TempData["DoctorName"]</p>
+    <p><strong>Ngày khám:</strong> @TempData["Date"]</p>
+    <p><strong>Giờ:</strong> @TempData["Time"]</p>
+
+    <p class="mt-3">Vui lòng đến sớm <strong>15 phút</strong> và mang theo giấy tờ tùy thân nhé! 🩺</p>
+
+    <a href="/Home/LichDaDat" class="btn btn-primary mt-3">Xem lịch đã đặt</a>
+</div>

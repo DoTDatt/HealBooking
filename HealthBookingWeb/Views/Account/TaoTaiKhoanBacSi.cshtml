@@ -1,0 +1,25 @@
+﻿@model HealthBookingWeb.Models.User
+
+<h3 class="fw-bold mb-4">📋 Tạo tài khoản Bác sĩ</h3>
+
+<form asp-action="TaoTaiKhoanBacSi" method="post" class="col-md-6">
+    <div class="mb-3">
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Họ và tên</label>
+        <input asp-for="FullName" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Mật khẩu</label>
+        <input asp-for="Password" type="password" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">Tạo tài khoản</button>
+</form>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger mt-3">@ViewBag.Error</div>
+}

@@ -1,0 +1,45 @@
+﻿@model Specialty
+@{
+    var doctors = ViewBag.Doctors as List<DoctorProfile>;
+}
+
+<h2 class="fw-bold text-primary mb-2">🔬 @Model.Name</h2>
+<p class="text-muted">@Model.Description</p>
+<hr />
+
+<div class="row">
+    @if (doctors != null && doctors.Any())
+    {
+        foreach (var doctor in doctors)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body text-center">
+                        <img src="@Url.Content(string.IsNullOrEmpty(doctor.Images) ? "~/images/default-doctor.jpg" : doctor.Images)"
+                             class="rounded-circle mb-3" style="width: 100px; height: 100px; object-fit: cover;" />
+
+                        <h5 class="card-title fw-semibold text-dark">@doctor.User.FullName</h5>
+                        <p class="card-text small">@doctor.Bio</p>
+                        <p class="mb-1 text-muted">
+                            <i class="bi bi-hospital"></i> <strong>Cơ sở:</strong> @doctor.MedicalFacility?.Name
+                        </p>
+                        <p class="mb-2 text-muted">
+                            <i class="bi bi-cash-coin"></i> <strong>Giá khám:</strong> @doctor.ExaminationFee.ToString("N0") VND
+                        </p>
+
+                        <a asp-controller="Doctor" asp-action="Book" asp-route-doctorId="@doctor.DoctorProfileId"
+                           class="btn btn-outline-primary w-100">
+                            📅 Xem lịch & Đặt khám
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+    else
+    {
+        <div class="col-12">
+            <div class="alert alert-warning text-center">Chưa có bác sĩ nào trong chuyên khoa này.</div>
+        </div>
+    }
+</div>

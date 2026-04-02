@@ -1,0 +1,45 @@
+﻿@model HealthBookingWeb.Models.MedicalFacility
+@{
+    ViewData["Title"] = "Thông tin cơ sở y tế";
+}
+
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-4 text-center">
+            <img src="@Url.Content(Model.LogoUrl ?? "~/images/hospital-default.jpg")" class="img-fluid rounded shadow-sm" style="height:180px; object-fit:contain;" />
+        </div>
+        <div class="col-md-8">
+            <h3 class="fw-bold mb-2">@Model.Name</h3>
+            <p><strong>Địa chỉ:</strong> @Model.Address</p>
+            @if (!string.IsNullOrEmpty(Model.Phone))
+            {
+                <p><strong>Điện thoại:</strong> @Model.Phone</p>
+            }
+            @if (!string.IsNullOrEmpty(Model.Description))
+            {
+                <p class="mb-2" style="white-space: pre-line">@Model.Description</p>
+            }
+
+
+            @if (Model.DoctorProfiles != null && Model.DoctorProfiles.Any())
+            {
+                <hr />
+                <h4 class="fw-bold mb-3">👨‍⚕️ Bác sĩ tại cơ sở này</h4>
+                <div class="row g-3">
+                    @foreach (var doctor in Model.DoctorProfiles)
+                    {
+                        <div class="col-md-4">
+                            <div class="doctor-card p-3 text-center shadow-sm rounded">
+                                <img src="@Url.Content(doctor.Images ?? "~/images/default-doctor.jpg")" class="rounded-circle mb-2" style="height:100px; width:100px; object-fit:cover;" />
+                                <h6 class="fw-semibold mb-0">@doctor.User.FullName</h6>
+                                <p class="text-muted">@doctor.Specialty.Name</p>
+                                <a asp-controller="Doctor" asp-action="ChiTietBacSi" asp-route-id="@doctor.DoctorProfileId" class="btn btn-sm btn-outline-primary mt-2">Xem hồ sơ</a>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+
+        </div>
+    </div>
+</div>

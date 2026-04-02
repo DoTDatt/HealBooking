@@ -1,0 +1,81 @@
+﻿@model List<Booking>
+
+@{
+    ViewData["Title"] = "🗓️ Lịch khám của bạn";
+
+    var upcomingBookings = Model.Where(b =>
+    {
+        var startTime = DateTime.Parse(b.Schedule.TimeSlot.Split('-')[0].Trim());
+        var fullDateTime = b.Schedule.Date.Date.Add(startTime.TimeOfDay);
+        return fullDateTime > DateTime.Now;
+    }).ToList();
+
+    var pastBookings = Model.Where(b =>
+    {
+        var startTime = DateTime.Parse(b.Schedule.TimeSlot.Split('-')[0].Trim());
+        var fullDateTime = b.Schedule.Date.Date.Add(startTime.TimeOfDay);
+        return fullDateTime <= DateTime.Now;
+    }).ToList();
+}
+
+<h2 class="fw-bold mb-4">@ViewData["Title"]</h2>
+
+<!-- 🟢 LỊCH KHÁM SẮP TỚI -->
+<h4 class="mt-4 text-success">🟢 Lịch khám sắp tới</h4>
+
+@if (!upcomingBookings.Any())
+{
+    <div class="alert alert-warning">Bạn không có lịch khám nào sắp tới.</div>
+}
+else
+{
+    <div class="list-group">
+        @foreach (var booking in upcomingBookings)
+        {
+            var schedule = booking.Schedule;
+            var doctor = schedule.Doctor;
+
+            <div class="list-group-item mb-2 shadow-sm border rounded">
+                <h5 class="mb-1 text-primary">@doctor.User.FullName</h5>
+                <p class="mb-1">
+                    <strong>Ngày khám:</strong> @schedule.Date.ToString("dd/MM/yyyy")<br />
+                    <strong>Giờ:</strong> @schedule.TimeSlot<br />
+                    <strong>Hình thức:</strong> @booking.AppointmentType<br />
+                    <strong>Chuyên khoa:</strong> @doctor.Specialty?.Name<br />
+                    <strong>Cơ sở:</strong> @doctor.MedicalFacility?.Name
+                </p>
+                <small class="text-muted">Đặt lúc: @booking.BookingDate.ToString("dd/MM/yyyy HH:mm")</small>
+            </div>
+        }
+    </div>
+}
+
+<!-- ⚪ LỊCH ĐÃ KHÁM -->
+<h4 class="mt-5 text-secondary">⚪ Lịch đã khám</h4>
+
+@if (!pastBookings.Any())
+{
+    <div class="alert alert-info">Bạn chưa có lịch khám nào trong quá khứ.</div>
+}
+else
+{
+    <div class="list-group">
+        @foreach (var booking in pastBookings)
+        {
+            var schedule = booking.Schedule;
+            var doctor = schedule.Doctor;
+
+            <div class="list-group-item mb-2 shadow-sm border rounded bg-light">
+                <h5 class="mb-1 text-dark">@doctor.User.FullName</h5>
+                <p class="mb-1">
+                    <strong>Ngày khám:</strong> @schedule.Date.ToString("dd/MM/yyyy")<br />
+                    <strong>Giờ:</strong> @schedule.TimeSlot<br />
+                    <strong>Hình thức:</strong> @booking.AppointmentType<br />
+                    <strong>Chuyên khoa:</strong> @doctor.Specialty?.Name<br />
+                    <strong>Cơ sở:</strong> @doctor.MedicalFacility?.Name
+                </p>
+                <small class="text-muted">Đặt lúc: @booking.BookingDate.ToString("dd/MM/yyyy HH:mm")</small>
+            </div>
+        }
+    </div>
+}

@@ -1,0 +1,42 @@
+﻿@model List<HealthBookingWeb.Models.MedicalRecord>
+
+@{
+    ViewData["Title"] = "📋 Bệnh án của tôi";
+}
+
+<h2 class="fw-bold mb-4 text-primary">@ViewData["Title"]</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-warning text-center shadow-sm rounded">
+        <i class="fas fa-exclamation-circle me-2"></i> Bạn chưa có bệnh án nào.
+    </div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle shadow rounded">
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col"><i class="far fa-calendar-alt"></i> Ngày tạo</th>
+                    <th scope="col"><i class="fas fa-stethoscope"></i> Chẩn đoán</th>
+                    <th scope="col"><i class="fas fa-notes-medical"></i> Triệu chứng</th>
+                    <th scope="col"><i class="fas fa-pills"></i> Thuốc</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var record in Model)
+                {
+                    <tr>
+                        <td>@record.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                        <td>@record.Diagnosis</td>
+                        <td>@record.Symptoms</td>
+                        <td>
+                            <pre class="mb-0 text-break" style="white-space: pre-wrap;">@record.Medicines</pre>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

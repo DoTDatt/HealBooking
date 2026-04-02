@@ -1,0 +1,38 @@
+﻿@model HealthBookingWeb.Models.PatientProfile
+@{
+    ViewData["Title"] = "📝 Chỉnh sửa hồ sơ bệnh nhân";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="UserId" />
+
+    <div class="mb-3">
+        <label asp-for="User.FullName" class="form-label">Họ tên</label>
+        <input asp-for="User.FullName" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="User.Email" class="form-label">Email</label>
+        <input asp-for="User.Email" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Gender" class="form-label">Giới tính</label>
+        <input asp-for="Gender" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="DateOfBirth" class="form-label">Ngày sinh</label>
+        <input asp-for="DateOfBirth" class="form-control" type="date" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="PhoneNumber" class="form-label">Số điện thoại</label>
+        <input asp-for="PhoneNumber" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">💾 Lưu</button>
+    <a asp-action="SelectPatient" asp-controller="MedicalRecord" class="btn btn-secondary">⬅ Quay lại</a>
+</form>

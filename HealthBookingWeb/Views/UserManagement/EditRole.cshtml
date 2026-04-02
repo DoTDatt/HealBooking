@@ -1,0 +1,22 @@
+﻿@model HealthBookingWeb.Models.User
+@{
+    ViewData["Title"] = "Chỉnh sửa quyền";
+}
+
+<h2>🔧 Cập nhật quyền cho @Model.FullName</h2>
+
+<form asp-action="EditRole" method="post">
+    <input type="hidden" name="id" value="@Model.UserId" />
+
+    <div class="mb-3">
+        <label class="form-label">Quyền hiện tại</label>
+        <select name="role" class="form-select">
+            <option value="User" selected="@("User" == Model.Role)">User</option>
+            <option value="Doctor" selected="@("Doctor" == Model.Role)">Doctor</option>
+            <option value="Admin" selected="@("Admin" == Model.Role)">Admin</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+</form>

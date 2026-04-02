@@ -1,0 +1,29 @@
+﻿@model List<HealthBookingWeb.Models.PatientProfile>
+
+<h2>Danh sách hồ sơ bệnh nhân</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Họ tên</th>
+            <th>Giới tính</th>
+            <th>Ngày sinh</th>
+            <th>Điện thoại</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var profile in Model)
+        {
+            <tr>
+                <td>@profile.User.FullName</td>
+                <td>@profile.Gender</td>
+                <td>@profile.DateOfBirth.ToShortDateString()</td>
+                <td>@profile.PhoneNumber</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@profile.PatientProfileId" class="btn btn-sm btn-warning">Sửa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

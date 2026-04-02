@@ -1,0 +1,88 @@
+﻿@model List<HealthBookingWeb.Models.Booking>
+@using HealthBookingWeb.Models
+@{
+    ViewData["Title"] = "📋 Tất cả lịch khám đã đặt";
+    var facilities = ViewBag.Facilities as List<MedicalFacility>;
+    var doctors = ViewBag.Doctors as List<DoctorProfile>;
+}
+
+<h2 class="mb-4">@ViewData["Title"]</h2>
+
+<!-- 🔍 FORM LỌC -->
+<form method="get" class="row g-3 mb-4">
+    <div class="col-md-3">
+        <label class="form-label">Bác sĩ</label>
+        <select name="doctorId" class="form-select">
+            <option value="">-- Tất cả bác sĩ --</option>
+            @foreach (var doctor in doctors)
+            {
+                <option value="@doctor.DoctorProfileId"
+                        selected="@(Context.Request.Query["doctorId"] == doctor.DoctorProfileId.ToString() ? "selected" : null)">
+                    @doctor.User.FullName - @doctor.Specialty?.Name (@doctor.MedicalFacility?.Name)
+                </option>
+            }
+        </select>
+    </div>
+
+    <div class="col-md-3">
+        <label class="form-label">Cơ sở y tế</label>
+        <select name="facilityId" class="form-select">
+            <option value="">-- Tất cả --</option>
+            @foreach (var f in facilities)
+            {
+                <option value="@f.MedicalFacilityId"
+                        selected="@(Context.Request.Query["facilityId"] == f.MedicalFacilityId.ToString() ? "selected" : null)">
+                    @f.Name
+                </option>
+            }
+        </select>
+    </div>
+
+    <div class="col-md-2">
+        <label class="form-label">Từ ngày</label>
+        <input type="date" name="fromDate" class="form-control" value="@Context.Request.Query["fromDate"]" />
+    </div>
+
+    <div class="col-md-2">
+        <label class="form-label">Đến ngày</label>
+        <input type="date" name="toDate" class="form-control" value="@Context.Request.Query["toDate"]" />
+    </div>
+
+    <div class="col-md-2 align-self-end">
+        <button type="submit" class="btn btn-primary w-100">🔍 Lọc</button>
+    </div>
+</form>
+
+<!-- 📝 DANH SÁCH -->
+@if (!Model.Any())
+{
+    <div class="alert alert-warning">Không có lịch nào phù hợp.</div>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead class="table-light">
+            <tr>
+                <th>Bệnh nhân</th>
+                <th>Bác sĩ</th>
+                <th>Ngày</th>
+                <th>Giờ</th>
+                <th>Chuyên khoa</th>
+                <th>Cơ sở</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var booking in Model)
+            {
+                <tr>
+                    <td>@booking.User.FullName</td>
+                    <td>@booking.Schedule.Doctor.User.FullName</td>
+                    <td>@booking.Schedule.Date.ToString("dd/MM/yyyy")</td>
+                    <td>@booking.Schedule.TimeSlot</td>
+                    <td>@booking.Schedule.Doctor.Specialty?.Name</td>
+                    <td>@booking.Schedule.Doctor.MedicalFacility?.Name</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

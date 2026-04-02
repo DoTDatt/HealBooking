@@ -1,0 +1,1607 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Study\\Basic project\\HealthBookingWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\medicalrecord\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\medicalrecord\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\medicalrecord\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\medicalrecord\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\doctor\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\doctor\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\schedulegeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\schedulegeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\specialtycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\specialtycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\specialty\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\specialty\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\doctor\\lichkham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\doctor\\lichkham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\medicalrecord\\selectpatient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\medicalrecord\\selectpatient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\medicalrecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\medicalrecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\medicalrecord\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\medicalrecord\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\usermanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\usermanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\bookingmanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\bookingmanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\medicalfacilitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\medicalfacilitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\patientprofile\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\patientprofile\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\medicalrecord\\patientrecords.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\medicalrecord\\patientrecords.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\medicalrecord\\mymedicalrecords.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\medicalrecord\\mymedicalrecords.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\patientprofile\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\patientprofile\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\patientprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\patientprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\medicalfacility\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\medicalfacility\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\doctorprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\doctorprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\medicalrecord\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\medicalrecord\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\article\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\article\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\patientprofile\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\patientprofile\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\medicalfacility\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\medicalfacility\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\doctor\\chitietbacsi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\doctor\\chitietbacsi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\article\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\article\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\article\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\article\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\medicalrecord\\choosebooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\medicalrecord\\choosebooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\patientprofile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\patientprofile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\booking\\tatcalichdat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\booking\\tatcalichdat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\botcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\botcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\account\\taotaikhoanbacsi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\account\\taotaikhoanbacsi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\medicalfacility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\medicalfacility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\prescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\prescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\telemedicinecondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\telemedicinecondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\doctor\\thanhtoanthanhcong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\doctor\\thanhtoanthanhcong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250714010442_RemoveOldTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HealthBookingWeb\\Migrations\\20250714010442_RemoveOldTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\data\\healthbookingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\data\\healthbookingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\migrations\\20250701114104_addmedicalrecordtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\migrations\\20250701114104_addmedicalrecordtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.MedicalRecords.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\migrations\\20250625122102_addpatientprofiletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\migrations\\20250625122102_addpatientprofiletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\migrations\\20250622022404_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\migrations\\20250622022404_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.PatientProfiles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\usermanagement\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\usermanagement\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\home\\lichdadat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\home\\lichdadat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Prescriptions.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Bookings.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\patientprofile\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\patientprofile\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.MedicalFacilities.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.DoctorProfiles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Schedules.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\migrations\\20250701061020_addprescriptiontableonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\migrations\\20250701061020_addprescriptiontableonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Articles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\article\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\article\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\article\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\article\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\usermanagement\\editrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\usermanagement\\editrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\bot\\chat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\bot\\chat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\services\\groqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\services\\groqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\services\\chatgptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\services\\chatgptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\doctor\\danhsachbacsi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\doctor\\danhsachbacsi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\vnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\vnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|7cc5279d-fe98-4058-b285-4236a6ad2935MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Specialties.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|af97ebad-5370-4fc0-88d9-d94e46e96202MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Specialties.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\vnpay\\paymentresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\vnpay\\paymentresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\doctor\\xacnhanthanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\doctor\\xacnhanthanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|bab07748-91f4-460c-950c-db71b507001dMSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Specialties.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\controllers\\vnpaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\controllers\\vnpaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\specialty\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\specialty\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\doctor\\nhapthongtinbacsi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\doctor\\nhapthongtinbacsi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Payments.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|13516b3a-3e24-4e32-9b47-4b983820c812MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Payments.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|f5adcb91-cb42-4306-92cd-62356fbf4bb8MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Payments.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\vnpaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\vnpaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\models\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\models\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|a79e07fc-e759-4bb3-ada8-0a28076040aeMSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Bookings.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\project\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250619134607_FixScheduleRelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\project\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250619134349_SeedDoctorSchedules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\project\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250619125127_SeedDoctors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|85ab993d-4a03-4b19-a7ab-cecc1071aaacMSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.DoctorProfiles.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|c:\\study\\basic project\\healthbookingweb\\healthbookingweb\\migrations\\20250714010642_recreatemedicalrecordtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4A5AA4-6806-48B1-B204-836FD297519B}|HealthBookingWeb\\HealthBookingWeb.csproj|solutionrelative:healthbookingweb\\migrations\\20250714010642_recreatemedicalrecordtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 212,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-18T14:01:43.242Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\MedicalRecord\\Edit.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\Edit.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\MedicalRecord\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-14T07:02:33.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PatientRecords.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\PatientRecords.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\MedicalRecord\\PatientRecords.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\PatientRecords.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\MedicalRecord\\PatientRecords.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-14T03:26:55.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SelectPatient.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\SelectPatient.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\MedicalRecord\\SelectPatient.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\SelectPatient.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\MedicalRecord\\SelectPatient.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-14T03:26:33.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MyMedicalRecords.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\MyMedicalRecords.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\MedicalRecord\\MyMedicalRecords.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\MyMedicalRecords.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\MedicalRecord\\MyMedicalRecords.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-14T03:24:26.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "dbo.Users.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Users.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-14T02:06:00.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\Details.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\MedicalRecord\\Details.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\Details.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\MedicalRecord\\Details.cshtml",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAcwM4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-14T01:45:33.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ChooseBooking.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\ChooseBooking.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\MedicalRecord\\ChooseBooking.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\ChooseBooking.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\MedicalRecord\\ChooseBooking.cshtml",
+              "ViewState": "AgIAALEAAAAAAAAAAAAAADkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-14T01:43:07.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "20250714010642_RecreateMedicalRecordTable.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250714010642_RecreateMedicalRecordTable.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Migrations\\20250714010642_RecreateMedicalRecordTable.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250714010642_RecreateMedicalRecordTable.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Migrations\\20250714010642_RecreateMedicalRecordTable.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwDAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T01:06:42.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20250714010442_RemoveOldTables.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250714010442_RemoveOldTables.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Migrations\\20250714010442_RemoveOldTables.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250714010442_RemoveOldTables.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Migrations\\20250714010442_RemoveOldTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T01:04:42.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BotController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\BotController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\BotController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\BotController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\BotController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T02:16:30.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "dbo.MedicalRecords.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.MedicalRecords.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.MedicalRecords.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-07T01:39:14.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\Create.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\MedicalRecord\\Create.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\Create.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\MedicalRecord\\Create.cshtml",
+              "ViewState": "AgIAAJgBAAAAAAAAAAAAALYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-01T11:50:46.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\Index.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\MedicalRecord\\Index.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalRecord\\Index.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\MedicalRecord\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAcwHAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-01T11:50:17.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MedicalRecordController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\MedicalRecordController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\MedicalRecordController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\MedicalRecordController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\MedicalRecordController.cs",
+              "ViewState": "AgIAABoBAAAAAAAAAADgvzIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:47:22.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20250701114104_AddMedicalRecordTable.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250701114104_AddMedicalRecordTable.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Migrations\\20250701114104_AddMedicalRecordTable.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250701114104_AddMedicalRecordTable.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Migrations\\20250701114104_AddMedicalRecordTable.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:44:38.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20250622022404_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250622022404_InitialCreate.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Migrations\\20250622022404_InitialCreate.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250622022404_InitialCreate.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Migrations\\20250622022404_InitialCreate.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:44:27.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MedicalRecord.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\MedicalRecord.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\MedicalRecord.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\MedicalRecord.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\MedicalRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:38:03.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "dbo.Bookings.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Bookings.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Bookings.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-01T10:01:19.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "dbo.PatientProfiles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.PatientProfiles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.PatientProfiles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-01T09:58:56.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "dbo.Prescriptions.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Prescriptions.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Prescriptions.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-01T09:35:27.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAcwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-01T09:29:48.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "20250701061020_AddPrescriptionTableOnly.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250701061020_AddPrescriptionTableOnly.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Migrations\\20250701061020_AddPrescriptionTableOnly.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250701061020_AddPrescriptionTableOnly.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Migrations\\20250701061020_AddPrescriptionTableOnly.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T06:10:21.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Prescription.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Prescription.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\Prescription.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Prescription.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\Prescription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T05:57:25.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DashBoard.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\PatientProfile\\DashBoard.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\PatientProfile\\DashBoard.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\PatientProfile\\DashBoard.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\PatientProfile\\DashBoard.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T13:16:21.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\PatientProfile\\Details.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\PatientProfile\\Details.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\PatientProfile\\Details.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\PatientProfile\\Details.cshtml",
+              "ViewState": "AgIAAL4BAAAAAAAAAAAcwNQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T12:42:54.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\PatientProfile\\Index.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\PatientProfile\\Index.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\PatientProfile\\Index.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\PatientProfile\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T13:05:25.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LichKham.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\LichKham.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Doctor\\LichKham.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\LichKham.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Doctor\\LichKham.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-22T12:58:06.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LichDaDat.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Home\\LichDaDat.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Home\\LichDaDat.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Home\\LichDaDat.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Home\\LichDaDat.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-20T14:33:24.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PatientProfile.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\PatientProfile.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\PatientProfile.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\PatientProfile.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\PatientProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T12:19:20.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAUwK0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T12:21:54.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T13:16:31.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\PatientProfile\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\PatientProfile\\Edit.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\PatientProfile\\Edit.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\PatientProfile\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T13:06:06.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Article\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Article\\Edit.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Article\\Edit.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Article\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-22T08:58:06.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\PatientProfile\\Create.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\PatientProfile\\Create.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\PatientProfile\\Create.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\PatientProfile\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T12:32:45.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIAwwDkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T14:37:22.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20250625122102_AddPatientProfileTable.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250625122102_AddPatientProfileTable.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Migrations\\20250625122102_AddPatientProfileTable.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250625122102_AddPatientProfileTable.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Migrations\\20250625122102_AddPatientProfileTable.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T12:52:00.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "HealthBookingDbContext.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Data\\HealthBookingDbContext.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Data\\HealthBookingDbContext.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Data\\HealthBookingDbContext.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Data\\HealthBookingDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T11:46:29.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "dbo.Schedules.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Schedules.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Schedules.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-25T10:31:26.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TatCaLichDat.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Booking\\TatCaLichDat.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Booking\\TatCaLichDat.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Booking\\TatCaLichDat.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Booking\\TatCaLichDat.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T10:22:31.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BookingManagementController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\BookingManagementController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\BookingManagementController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\BookingManagementController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\BookingManagementController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:17:42.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Schedule.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Schedule.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\Schedule.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Schedule.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\Schedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T12:17:41.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Program.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Program.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Program.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T12:05:41.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DoctorProfile.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\DoctorProfile.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\DoctorProfile.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\DoctorProfile.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\DoctorProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T04:02:08.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Article\\Index.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Article\\Index.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Article\\Index.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Article\\Index.cshtml",
+              "ViewState": "AgIAACAAAAAAOKerPBMPwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-22T08:30:50.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\Booking.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Booking.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T12:17:56.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\DoctorController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\DoctorController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAADwv44AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T06:45:14.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAADwv1oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T13:14:18.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "EditRole.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\UserManagement\\EditRole.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\UserManagement\\EditRole.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\UserManagement\\EditRole.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\UserManagement\\EditRole.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-22T12:20:33.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserManagementController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\UserManagementController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\UserManagementController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\UserManagementController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\UserManagementController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T12:19:39.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\UserManagement\\Index.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\UserManagement\\Index.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\UserManagement\\Index.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\UserManagement\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-22T12:20:06.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ChatGPTService.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Services\\ChatGPTService.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Services\\ChatGPTService.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Services\\ChatGPTService.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Services\\ChatGPTService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T09:24:13.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Chat.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Bot\\Chat.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Bot\\Chat.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Bot\\Chat.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Bot\\Chat.cshtml",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAIwNYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-22T11:34:02.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\appsettings.json",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\appsettings.json",
+              "RelativeToolTip": "HealthBookingWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-16T11:56:48.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "GroqService.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Services\\GroqService.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Services\\GroqService.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Services\\GroqService.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Services\\GroqService.cs",
+              "ViewState": "AgIAABoBAAAAAAAAAAA0wDUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T11:55:08.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "dbo.MedicalFacilities.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.MedicalFacilities.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.MedicalFacilities.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-22T12:14:07.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalFacility\\Details.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\MedicalFacility\\Details.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalFacility\\Details.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\MedicalFacility\\Details.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-19T12:39:38.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Article\\Detail.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Article\\Detail.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Article\\Detail.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Article\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-22T08:31:17.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Article\\Delete.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Article\\Delete.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Article\\Delete.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Article\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-22T09:04:23.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Article\\Create.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Article\\Create.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Article\\Create.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Article\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-22T08:37:03.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ArticleController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\ArticleController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\ArticleController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\ArticleController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\ArticleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T08:30:06.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\Article.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Article.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\Article.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T08:29:14.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "dbo.Articles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Articles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Articles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-22T08:48:19.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "dbo.DoctorProfiles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.DoctorProfiles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.DoctorProfiles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-22T08:22:55.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ThanhtoanThanhCong.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\ThanhtoanThanhCong.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Doctor\\ThanhtoanThanhCong.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\ThanhtoanThanhCong.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Doctor\\ThanhtoanThanhCong.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-20T03:36:20.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "VnPayService.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\VnPayService.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\VnPayService.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\VnPayService.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\VnPayService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T03:21:11.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "DanhSachBacSi.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\DanhSachBacSi.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Doctor\\DanhSachBacSi.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\DanhSachBacSi.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Doctor\\DanhSachBacSi.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-19T07:12:35.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "PaymentResult.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\VNPay\\PaymentResult.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\VNPay\\PaymentResult.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\VNPay\\PaymentResult.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\VNPay\\PaymentResult.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-20T07:03:13.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Create dbo.Specialties.sql",
+              "DocumentMoniker": "af97ebad-5370-4fc0-88d9-d94e46e96202MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Specialties.sql",
+              "ToolTip": "af97ebad-5370-4fc0-88d9-d94e46e96202MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Specialties.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-20T14:44:41.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Specialty.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Specialty.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\Specialty.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Specialty.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\Specialty.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T12:16:38.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SpecialtyController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\SpecialtyController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\SpecialtyController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\SpecialtyController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\SpecialtyController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T15:31:53.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\Book.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Doctor\\Book.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\Book.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Doctor\\Book.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-20T11:28:06.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "XacNhanThanhToan.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\XacNhanThanhToan.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Doctor\\XacNhanThanhToan.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\XacNhanThanhToan.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Doctor\\XacNhanThanhToan.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwB0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-19T14:42:03.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-19T13:16:03.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScheduleGeneratorService.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\ScheduleGeneratorService.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\ScheduleGeneratorService.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\ScheduleGeneratorService.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\ScheduleGeneratorService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T14:51:00.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Create dbo.Specialties.sql",
+              "DocumentMoniker": "bab07748-91f4-460c-950c-db71b507001dMSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Specialties.sql",
+              "ToolTip": "bab07748-91f4-460c-950c-db71b507001dMSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Specialties.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-20T13:49:00.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "VNPayController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\VNPayController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\VNPayController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\VNPayController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\VNPayController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAUwC8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T03:23:12.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Specialty\\Index.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Specialty\\Index.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Specialty\\Index.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Specialty\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-20T09:52:34.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChiTiet.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Specialty\\ChiTiet.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Specialty\\ChiTiet.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Specialty\\ChiTiet.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Specialty\\ChiTiet.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-20T09:41:44.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "NhapThongTinBacSi.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\NhapThongTinBacSi.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Doctor\\NhapThongTinBacSi.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\NhapThongTinBacSi.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Doctor\\NhapThongTinBacSi.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-20T12:34:54.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TaoTaiKhoanBacSi.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Account\\TaoTaiKhoanBacSi.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Account\\TaoTaiKhoanBacSi.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Account\\TaoTaiKhoanBacSi.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Account\\TaoTaiKhoanBacSi.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-20T12:31:14.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalFacility\\Index.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\MedicalFacility\\Index.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\MedicalFacility\\Index.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\MedicalFacility\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-19T12:33:09.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Create dbo.Specialties.sql",
+              "DocumentMoniker": "7cc5279d-fe98-4058-b285-4236a6ad2935MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Specialties.sql",
+              "ToolTip": "7cc5279d-fe98-4058-b285-4236a6ad2935MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Specialties.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-20T09:38:56.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T15:27:08.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "dbo.Payments.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Payments.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/dbo.Payments.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-20T07:33:30.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "TelemedicineCondition.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\TelemedicineCondition.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\TelemedicineCondition.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\TelemedicineCondition.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\TelemedicineCondition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T06:09:48.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MedicalFacilityController.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\MedicalFacilityController.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Controllers\\MedicalFacilityController.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Controllers\\MedicalFacilityController.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Controllers\\MedicalFacilityController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAApwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:30:09.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "Create dbo.Payments.sql",
+              "DocumentMoniker": "13516b3a-3e24-4e32-9b47-4b983820c812MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Payments.sql",
+              "ToolTip": "13516b3a-3e24-4e32-9b47-4b983820c812MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Payments.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-20T07:32:53.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "Create dbo.Payments.sql",
+              "DocumentMoniker": "f5adcb91-cb42-4306-92cd-62356fbf4bb8MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Payments.sql",
+              "ToolTip": "f5adcb91-cb42-4306-92cd-62356fbf4bb8MSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Payments.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-20T07:31:20.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\Payment.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\Payment.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T12:18:15.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "VNPayModel.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\VNPayModel.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\VNPayModel.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\VNPayModel.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\VNPayModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBJwA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T04:33:37.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-20T04:15:54.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-20T04:15:55.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "Create dbo.Bookings.sql",
+              "DocumentMoniker": "a79e07fc-e759-4bb3-ada8-0a28076040aeMSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Bookings.sql",
+              "ToolTip": "a79e07fc-e759-4bb3-ada8-0a28076040aeMSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.Bookings.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-20T03:46:18.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "IVnPayService.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\IVnPayService.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\IVnPayService.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\IVnPayService.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\IVnPayService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T03:20:36.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "20250619134607_FixScheduleRelationship.cs",
+              "DocumentMoniker": "D:\\project\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250619134607_FixScheduleRelationship.cs",
+              "ToolTip": "D:\\project\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250619134607_FixScheduleRelationship.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T13:46:08.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "20250619134349_SeedDoctorSchedules.cs",
+              "DocumentMoniker": "D:\\project\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250619134349_SeedDoctorSchedules.cs",
+              "ToolTip": "D:\\project\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250619134349_SeedDoctorSchedules.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T13:43:49.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-19T13:26:25.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "20250619125127_SeedDoctors.cs",
+              "DocumentMoniker": "D:\\project\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250619125127_SeedDoctors.cs",
+              "ToolTip": "D:\\project\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\HealthBookingWeb\\Migrations\\20250619125127_SeedDoctors.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:51:27.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "Create dbo.DoctorProfiles.sql",
+              "DocumentMoniker": "85ab993d-4a03-4b19-a7ab-cecc1071aaacMSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.DoctorProfiles.sql",
+              "ToolTip": "85ab993d-4a03-4b19-a7ab-cecc1071aaacMSSQL__/_localdb__MSSQLLocalDB/HealthBookingDB/True/SqlTable/Create dbo.DoctorProfiles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-19T12:02:46.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MedicalFacility.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\MedicalFacility.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\MedicalFacility.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\MedicalFacility.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\MedicalFacility.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T11:45:45.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\User.cs",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Models\\User.cs",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Models\\User.cs",
+              "RelativeToolTip": "HealthBookingWeb\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T12:16:14.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ChiTietBacSi.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\ChiTietBacSi.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Doctor\\ChiTietBacSi.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Doctor\\ChiTietBacSi.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Doctor\\ChiTietBacSi.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-19T06:49:34.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "HealthBookingWeb\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Study\\Basic project\\HealthBookingWeb\\HealthBookingWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "HealthBookingWeb\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-19T05:51:14.12Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

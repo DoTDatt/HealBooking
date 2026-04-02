@@ -1,0 +1,38 @@
+﻿@model List<HealthBookingWeb.Models.Article>
+
+<h2 class="mb-4">📝 Cẩm nang sức khỏe</h2>
+
+<a asp-action="Create" class="btn btn-primary mb-3">➕ Thêm bài viết</a>
+
+<div class="row">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <img src="@item.ImagePath" class="card-img-top" alt="Ảnh minh họa" style="height:200px; object-fit:cover;" />
+                <div class="card-body">
+                    <h5 class="card-title">@item.Title</h5>
+                    <p class="card-text text-muted small">
+                        @item.CreatedAt.ToString("dd/MM/yyyy")
+                    </p>
+                    <p class="card-text">
+                        @item.Content.Substring(0, Math.Min(item.Content.Length, 100))...
+                    </p>
+                    <a asp-action="Detail" asp-route-id="@item.ArticleId" class="btn btn-outline-primary btn-sm">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<!-- Phân trang -->
+<nav aria-label="Page navigation">
+    <ul class="pagination justify-content-center">
+        @for (int i = 1; i <= (int)ViewBag.TotalPages; i++)
+        {
+            <li class="page-item @(i == ViewBag.CurrentPage ? "active" : "")">
+                <a class="page-link" asp-action="Index" asp-route-page="@i">@i</a>
+            </li>
+        }
+    </ul>
+</nav>

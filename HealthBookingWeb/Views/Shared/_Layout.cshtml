@@ -1,0 +1,266 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - HealthBooking</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/HealthBookingWeb.styles.css" asp-append-version="true" />
+
+
+    <style>
+        /* Sticky Footer Setup */
+        html, body {
+        height: 100%;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        }
+
+        main {
+        flex: 1;
+        }
+
+        /* 🔹 Top Bar */
+        .top-bar {
+        background-color: #e9f5fb;
+        padding: 5px 0;
+        font-size: 0.9rem;
+        color: #333;
+        }
+
+        /* 🔹 Header/Navbar */
+        .navbar-custom {
+        background-color: #007bff; /* xanh dương */
+        }
+
+        .navbar-custom .navbar-brand,
+        .navbar-custom .nav-link {
+        color: white;
+        font-weight: 500;
+        }
+
+        .navbar-custom .nav-link:hover {
+        color: #ffeb3b;
+        }
+
+        /* 🔹 Footer */
+        .footer-custom {
+        background-color: #e6f0f9; /* xanh nhạt dịu mắt */
+        color: #343a40;
+        border-top: 1px solid #ccc;
+        font-size: 0.95rem;
+        }
+
+        .footer-custom a {
+        color: #007bff;
+        text-decoration: none;
+        }
+
+        .footer-custom a:hover {
+        text-decoration: underline;
+        color: #0056b3;
+        }
+
+        .footer-custom h5, .footer-custom h6 {
+        color: #004085;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🔹 Top Info Bar -->
+    <div class="top-bar">
+        <div class="container d-flex justify-content-between">
+            <span>📞 Hỗ trợ: 1900 123 456</span>
+            <div>
+                @{
+                    var name = Context.Session.GetString("FullName");
+                    var role = Context.Session.GetString("Role");
+                }
+
+
+                @if (role == "Admin")
+                {
+                    <div class="nav-item">
+                        <a class="nav-link" asp-controller="Account" asp-action="TaoTaiKhoanBacSi">👨‍⚕️ Tạo tài khoản Bác sĩ</a>
+                    </div>
+                }
+
+                @if (!string.IsNullOrEmpty(name))
+                {
+                    <div class="text-end">
+                        👋 Xin chào, <strong>@name</strong>
+
+                        <a asp-controller="Account" asp-action="Logout">Đăng xuất</a>
+                    </div>
+                }
+                else
+                {
+                    <div class="text-end">
+                        <a class="text-dark" asp-controller="Account" asp-action="Login">Đăng nhập</a>
+                        <a class="text-dark ms-2" asp-controller="Account" asp-action="Register">Đăng ký</a>
+
+                    </div>
+
+                }
+
+            </div>
+        </div>
+    </div>
+
+    <!-- 🔹 Main Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" asp-controller="Home" asp-action="Index">🏥 HealthBooking</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+
+                    @if (Context.Session.GetString("Role") == "User")
+                    {
+                        <li class="nav-item me-2">
+                            <a asp-controller="Home" asp-action="LichDaDat" class="nav-link">
+                                📅 Xem lịch khám cá nhân
+                            </a>
+                        </li>
+                    }
+                    @if (Context.Session.GetString("Role") == "Doctor")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-warning" asp-controller="Doctor" asp-action="LichKham">
+                                🩺 Lịch khám của tôi
+                            </a>
+                        </li>
+                    }
+
+
+                    @if (Context.Session.GetString("Role") == "Admin")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="UserManagement" asp-action="Index">👥 Quản lý người dùng</a>
+                        </li>
+                    }
+
+                    @if (Context.Session.GetString("Role") == "Admin")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Booking" asp-action="TatCaLichDat">🗂️ Quản lý lịch khám</a>
+                        </li>
+                    }
+                    @if (Context.Session.GetString("Role") == "User")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="PatientProfile" asp-action="Details">
+                                🧾 Hồ sơ bệnh nhân
+                            </a>
+                        </li>
+                    }
+                    @if (Context.Session.GetString("Role") == "Doctor" || Context.Session.GetString("Role") == "Admin")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link fw-bold text-white" asp-controller="MedicalRecord" asp-action="SelectPatient">
+                                📝 Hồ sơ bệnh nhân
+                            </a>
+                        </li>
+                    }
+                   
+
+                   
+
+                    @if (Context.Session.GetString("Role") == "User")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="MedicalRecord" asp-action="MyMedicalRecords" asp-route-userId="@Context.Session.GetString("UserId")">
+                                📄 Bệnh án của tôi
+                            </a>
+                        </li>
+                    }
+                 
+                    @if (role == "Doctor")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="MedicalRecord" asp-action="Index">🩺 Tạo bệnh án</a>
+                        </li>
+                    }
+
+                    
+
+
+
+                    @* <li class="nav-item"> *@
+                    @*     <a asp-controller="Bot" asp-action="Chat" class="btn btn-warning text-dark"> *@
+                    @*         💬 Tư vấn sức khỏe AI *@
+                    @*     </a> *@
+                    @* </li> *@
+
+
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 🔹 Main Content -->
+    <main class="container py-4">
+        @RenderBody()
+    </main>
+
+    <!-- 🔹 Footer -->
+    <footer class="footer-custom">
+        <div class="container py-5">
+            <div class="row">
+                <!-- Cột 1: Giới thiệu -->
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">🏥 HealthBooking</h5>
+                    <p>Đặt lịch khám bệnh với bác sĩ uy tín, hỗ trợ người bệnh kết nối với cơ sở y tế chất lượng cao.</p>
+                    <p>📞 <strong>Hotline:</strong> 1900 123 456</p>
+                    <p>📧 <strong>Email:</strong> support@healthbooking.vn</p>
+                </div>
+
+                <!-- Cột 2: Thông tin chung -->
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold mb-3">📄 Thông tin</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">🔐 Chính sách bảo mật</a></li>
+                        <li><a href="#">📃 Điều khoản sử dụng</a></li>
+                        <li><a href="#">❓ Câu hỏi thường gặp</a></li>
+                        <li><a href="#">👩‍⚕️ Tuyển dụng</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 3: Đối tác -->
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold mb-3">🤝 Đối tác chuyên môn</h6>
+                    <ul class="list-unstyled">
+                        <li>• Hello Doctor</li>
+                        <li>• Bernard Healthcare</li>
+                        <li>• Doctor Check</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-center small text-muted mt-4">
+                &copy; 2025 HealthBooking.
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <!-- 🔹 Scripts -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

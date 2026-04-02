@@ -1,0 +1,51 @@
+﻿@model HealthBookingWeb.Models.DoctorProfile
+@{
+    ViewBag.Title = "Nhập hồ sơ bác sĩ";
+}
+
+<h4 class="mb-3 fw-bold">🩺 Nhập hồ sơ bác sĩ</h4>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+
+<form asp-action="NhapThongTinBacSi" method="post">
+    <input type="hidden" asp-for="UserId" />
+
+    <div class="mb-3">
+        <label>Chuyên khoa ID</label>
+        <input asp-for="SpecialtyId" class="form-control" />
+        <span asp-validation-for="SpecialtyId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Cơ sở y tế ID</label>
+        <input asp-for="MedicalFacilityId" class="form-control" />
+        <span asp-validation-for="MedicalFacilityId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Kinh nghiệm (năm)</label>
+        <input asp-for="ExperienceYears" class="form-control" />
+        <span asp-validation-for="ExperienceYears" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Giới thiệu</label>
+        <textarea asp-for="Bio" class="form-control"></textarea>
+        <span asp-validation-for="Bio" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Giá khám (VNĐ)</label>
+        <input asp-for="ExaminationFee" class="form-control" />
+        <span asp-validation-for="ExaminationFee" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Lưu hồ sơ</button>
+</form>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

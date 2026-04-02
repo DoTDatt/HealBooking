@@ -1,0 +1,44 @@
+﻿@model List<HealthBookingWeb.Models.PatientProfile>
+
+@{
+    ViewData["Title"] = "🔍 Chọn bệnh nhân";
+}
+
+<h2 class="text-center text-primary mb-4">@ViewData["Title"]</h2>
+
+<div class="table-responsive">
+    <table class="table table-hover table-bordered align-middle shadow-sm rounded bg-white">
+        <thead class="table-light text-center">
+            <tr>
+                <th>👤 Họ tên</th>
+                <th>📧 Email</th>
+                <th>⚧️ Giới tính</th>
+                <th>🎂 Ngày sinh</th>
+                <th>📱 Điện thoại</th>
+                <th>🛠️ Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var profile in Model)
+            {
+                <tr>
+                    <td>@profile.User.FullName</td>
+                    <td>@profile.User.Email</td>
+                    <td>@profile.Gender</td>
+                    <td>@profile.DateOfBirth.ToString("dd/MM/yyyy")</td>
+                    <td>@profile.PhoneNumber</td>
+                    <td class="text-center">
+                        <a href="@Url.Action("PatientRecords", "MedicalRecord", new { userId = profile.UserId })"
+                           class="btn btn-outline-info btn-sm me-1">
+                            📋 Xem bệnh án
+                        </a>
+                        <a href="@Url.Action("Edit", "MedicalRecord", new { id = profile.UserId })"
+                           class="btn btn-outline-warning btn-sm">
+                            ✏️ Sửa
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

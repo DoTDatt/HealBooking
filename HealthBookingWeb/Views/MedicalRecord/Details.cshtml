@@ -1,0 +1,231 @@
+﻿@model HealthBookingWeb.Models.MedicalRecord
+
+@{
+    ViewData["Title"] = "Chi tiết bệnh án";
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <div class="page-title-box">
+                <h4 class="page-title">Chi tiết bệnh án</h4>
+                <div class="page-title-right">
+                    <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Trang chủ</a></li>
+                        <li class="breadcrumb-item"><a href="@Url.Action("Index", "MedicalRecord")">Bệnh án</a></li>
+                        <li class="breadcrumb-item active">Chi tiết</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-file-medical"></i> Bệnh án #@Model.MedicalRecordId
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <!-- Thông tin bệnh nhân và bác sĩ -->
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title text-primary">
+                                        <i class="fas fa-user"></i> Thông tin bệnh nhân
+                                    </h6>
+                                    <table class="table table-sm table-borderless">
+                                        <tr>
+                                            <td><strong>Họ tên:</strong></td>
+                                            <td>@Model.Patient?.FullName</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Email:</strong></td>
+                                            <td>@Model.Patient?.Email</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Mã bệnh nhân:</strong></td>
+                                            <td>@Model.PatientId</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title text-success">
+                                        <i class="fas fa-user-md"></i> Thông tin đặt lịch
+                                    </h6>
+                                    <table class="table table-sm table-borderless">
+                                        <tr>
+                                            <td><strong>Mã đặt lịch:</strong></td>
+                                            <td>@Model.BookingId</td>
+                                        </tr>
+                                        @if (Model.Booking != null)
+                                        {
+                                            <tr>
+                                                <td><strong>Ngày đặt:</strong></td>
+                                                <td>@Model.Booking.BookingDate.ToString("dd/MM/yyyy")</td>
+                                            </tr>
+                                            @if (Model.Booking.Schedule?.Doctor != null)
+                                            {
+                                                
+                                                <tr>
+                                                    <td><strong>Chuyên khoa:</strong></td>
+                                                    <td>@Model.Booking.Schedule.Doctor.Specialty</td>
+                                                </tr>
+                                            }
+                                            @if (Model.Booking.Schedule != null)
+                                            {
+                                                <tr>
+                                                    <td><strong>Khung giờ:</strong></td>
+                                                    <td><span class="badge bg-info">@Model.Booking.Schedule.TimeSlot</span></td>
+                                                </tr>
+                                            }
+                                        }
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Thông tin bệnh án -->
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-4">
+                                <h6 class="text-primary">
+                                    <i class="fas fa-stethoscope"></i> Chẩn đoán
+                                </h6>
+                                <div class="alert alert-primary">
+                                    <strong>@Model.Diagnosis</strong>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="text-warning">
+                                    <i class="fas fa-thermometer-half"></i> Triệu chứng
+                                </h6>
+                                <div class="border rounded p-3">
+                                    @if (!string.IsNullOrEmpty(Model.Symptoms))
+                                    {
+                                        <pre class="mb-0">@Model.Symptoms</pre>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">Không có thông tin</span>
+                                    }
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="text-info">
+                                    <i class="fas fa-clipboard-list"></i> Kế hoạch điều trị
+                                </h6>
+                                <div class="border rounded p-3">
+                                    @if (!string.IsNullOrEmpty(Model.TreatmentPlan))
+                                    {
+                                        <pre class="mb-0">@Model.TreatmentPlan</pre>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">Không có kế hoạch điều trị</span>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mb-4">
+                                <h6 class="text-success">
+                                    <i class="fas fa-pills"></i> Thuốc và liều dùng
+                                </h6>
+                                <div class="border rounded p-3">
+                                    @if (!string.IsNullOrEmpty(Model.Medicines))
+                                    {
+                                        <pre class="mb-0">@Model.Medicines</pre>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">Không có thuốc</span>
+                                    }
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="text-secondary">
+                                    <i class="fas fa-sticky-note"></i> Ghi chú
+                                </h6>
+                                <div class="border rounded p-3">
+                                    @if (!string.IsNullOrEmpty(Model.Notes))
+                                    {
+                                        <pre class="mb-0">@Model.Notes</pre>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">Không có ghi chú</span>
+                                    }
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="text-dark">
+                                    <i class="fas fa-info-circle"></i> Thông tin khác
+                                </h6>
+                                <table class="table table-sm table-borderless">
+                                    <tr>
+                                        <td><strong>Ngày tạo:</strong></td>
+                                        <td>@Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nút hành động -->
+                    <div class="row mt-4">
+                        <div class="col-12">
+                            <div class="text-end">
+                                <a href="@Url.Action("Index", "MedicalRecord")" class="btn btn-secondary">
+                                    <i class="fas fa-arrow-left"></i> Quay lại danh sách
+                                </a>
+                                
+                                <button type="button" class="btn btn-info" onclick="window.print()">
+                                    <i class="fas fa-print"></i> In bệnh án
+                                </button>
+                                <button type="button" class="btn btn-success" onclick="exportToPDF()">
+                                    <i class="fas fa-file-pdf"></i> Xuất PDF
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script>
+    function exportToPDF() {
+        // Tạm thời ẩn các nút
+        const buttons = document.querySelectorAll('.btn');
+        buttons.forEach(btn => btn.style.display = 'none');
+
+        // Sử dụng window.print() hoặc có thể tích hợp thư viện PDF
+        window.print();
+
+        // Hiển thị lại các nút sau khi in
+        setTimeout(() => {
+            buttons.forEach(btn => btn.style.display = 'inline-block');
+        }, 1000);
+    }
+
+    // Confirmation trước khi xóa (nếu cần)
+    function confirmDelete() {
+        return confirm('Bạn có chắc chắn muốn xóa bệnh án này?');
+    }
+</script>

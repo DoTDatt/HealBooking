@@ -1,0 +1,439 @@
+﻿@model HealthBookingWeb.Models.MedicalRecord
+
+@{
+    ViewData["Title"] = "Tạo bệnh án";
+    var booking = ViewBag.Booking as HealthBookingWeb.Models.Booking;
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <div class="page-title-box">
+                <h4 class="page-title">Tạo bệnh án</h4>
+                <div class="page-title-right">
+                    <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Trang chủ</a></li>
+                        <li class="breadcrumb-item"><a href="@Url.Action("Index", "MedicalRecord")">Bệnh án</a></li>
+                        <li class="breadcrumb-item active">Tạo mới</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <form asp-action="Create" method="post">
+                        <div asp-validation-summary="All" class="text-danger"></div>
+
+                        <input type="hidden" asp-for="BookingId" />
+                        <input type="hidden" asp-for="PatientId" />
+
+                        <!-- Thông tin booking -->
+                        <div class="row mb-4">
+                            <div class="col-12">
+                                <div class="alert alert-info">
+                                    <h5><i class="fas fa-info-circle"></i> Thông tin lịch khám</h5>
+                                    <div class="row">
+                                        <div class="col-md-4">
+                                            <strong>Bệnh nhân:</strong> @booking.User.FullName<br>
+                                            <strong>Email:</strong> @booking.User.Email<br>
+
+                                        </div>
+                                        <div class="col-md-4">
+
+                                            <strong>Chuyên khoa:</strong> @booking.Schedule.Doctor.Specialty<br>
+                                            <strong>Ngày khám:</strong> @booking.BookingDate.ToString("dd/MM/yyyy")
+                                        </div>
+                                        <div class="col-md-4">
+                                            <strong>Khung giờ:</strong> @booking.Schedule.TimeSlot<br>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Form nhập liệu -->
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label asp-for="Diagnosis" class="form-label">
+                                        <i class="fas fa-stethoscope"></i> Chẩn đoán <span class="text-danger">*</span>
+                                    </label>
+                                    <textarea asp-for="Diagnosis" class="form-control" rows="3"
+                                              placeholder="Nhập chẩn đoán của bác sĩ..."></textarea>
+                                    <span asp-validation-for="Diagnosis" class="text-danger"></span>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Symptoms" class="form-label">
+                                        <i class="fas fa-thermometer-half"></i> Triệu chứng
+                                    </label>
+                                    <textarea asp-for="Symptoms" class="form-control" rows="3"
+                                              placeholder="Mô tả triệu chứng của bệnh nhân..."></textarea>
+                                    <span asp-validation-for="Symptoms" class="text-danger"></span>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="TreatmentPlan" class="form-label">
+                                        <i class="fas fa-clipboard-list"></i> Kế hoạch điều trị
+                                    </label>
+                                    <textarea asp-for="TreatmentPlan" class="form-control" rows="3"
+                                              placeholder="Nhập kế hoạch điều trị..."></textarea>
+                                    <span asp-validation-for="TreatmentPlan" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <!-- Thuốc và liều dùng với form cải tiến -->
+                                <div class="mb-3">
+                                    <label class="form-label">
+                                        <i class="fas fa-pills"></i> Thuốc và liều dùng <span class="text-danger">*</span>
+                                    </label>
+
+                                    <!-- Container cho danh sách thuốc -->
+                                    <div id="medicine-container">
+                                        <div class="medicine-item mb-2 p-3 border rounded">
+                                            <div class="row">
+                                                <div class="col-md-6">
+                                                    <label class="form-label">Tên thuốc</label>
+                                                    <div class="position-relative">
+                                                        <input type="text" class="form-control medicine-name"
+                                                               placeholder="Nhập tên thuốc..." autocomplete="off">
+                                                        <ul class="suggestion-list list-group position-absolute bg-white shadow"
+                                                            style="z-index:1000; max-height: 200px; overflow-y: auto; display: none;"></ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <label class="form-label">Dạng thuốc</label>
+                                                    <select class="form-select medicine-type">
+                                                        <option value="">Chọn dạng thuốc</option>
+                                                        <option value="viên">Viên</option>
+                                                        <option value="hộp">Hộp</option>
+                                                        <option value="chai">Chai</option>
+                                                        <option value="gói">Gói</option>
+                                                        <option value="ống">Ống</option>
+                                                        <option value="lọ">Lọ</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="row mt-2">
+                                                <div class="col-md-4">
+                                                    <label class="form-label">Liều lượng</label>
+                                                    <input type="text" class="form-control medicine-dosage"
+                                                           placeholder="VD: 500mg">
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <label class="form-label">Số lượng/lần</label>
+                                                    <input type="number" class="form-control medicine-quantity"
+                                                           placeholder="1" min="1">
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <label class="form-label">Số lần/ngày</label>
+                                                    <select class="form-select medicine-frequency">
+                                                        <option value="">Chọn tần suất</option>
+                                                        <option value="1">1 lần/ngày</option>
+                                                        <option value="2">2 lần/ngày</option>
+                                                        <option value="3">3 lần/ngày</option>
+                                                        <option value="4">4 lần/ngày</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="row mt-2">
+                                                <div class="col-md-8">
+                                                    <label class="form-label">Thời gian uống</label>
+                                                    <select class="form-select medicine-timing">
+                                                        <option value="">Chọn thời gian uống</option>
+                                                        <option value="trước ăn">Trước ăn</option>
+                                                        <option value="sau ăn">Sau ăn</option>
+                                                        <option value="trong lúc ăn">Trong lúc ăn</option>
+                                                        <option value="khi đói">Khi đói</option>
+                                                        <option value="trước khi ngủ">Trước khi ngủ</option>
+                                                    </select>
+                                                </div>
+                                                <div class="col-md-4 d-flex align-items-end">
+                                                    <button type="button" class="btn btn-danger btn-sm remove-medicine" style="display: none;">
+                                                        <i class="fas fa-trash"></i> Xóa
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button type="button" class="btn btn-outline-primary btn-sm" id="add-medicine">
+                                        <i class="fas fa-plus"></i> Thêm thuốc
+                                    </button>
+
+                                    <!-- Hidden field để lưu dữ liệu thuốc -->
+                                    <textarea asp-for="Medicines" class="form-control d-none" id="medicines-data"></textarea>
+                                    <span asp-validation-for="Medicines" class="text-danger"></span>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Notes" class="form-label">
+                                        <i class="fas fa-sticky-note"></i> Ghi chú thêm
+                                    </label>
+                                    <textarea asp-for="Notes" class="form-control" rows="3"
+                                              placeholder="Ghi chú thêm cho bệnh nhân..."></textarea>
+                                    <span asp-validation-for="Notes" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Buttons -->
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="text-end">
+                                    <a href="@Url.Action("ChooseBooking", "MedicalRecord")" class="btn btn-secondary me-2">
+                                        <i class="fas fa-times"></i> Hủy
+                                    </a>
+                                    <button type="submit" class="btn btn-success">
+                                        <i class="fas fa-save"></i> Lưu bệnh án
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Auto-resize textareas
+        $(document).ready(function () {
+            $('textarea').each(function () {
+                this.style.height = 'auto';
+                this.style.height = (this.scrollHeight) + 'px';
+            });
+
+            $('textarea').on('input', function () {
+                this.style.height = 'auto';
+                this.style.height = (this.scrollHeight) + 'px';
+            });
+        });
+
+        // Danh sách thuốc để gợi ý
+        const drugList = [
+            "Paracetamol",
+            "Amoxicillin",
+            "Vitamin C",
+            "Cefixime",
+            "Omeprazole",
+            "Decolgen",
+            "Panadol",
+            "Tiffy",
+            "Alpha Choay",
+            "Clorpheniramine",
+            "Aspirin",
+            "Ibuprofen",
+            "Cetirizine",
+            "Loratadine",
+            "Metformin",
+            "Simvastatin",
+            "Atorvastatin",
+            "Lisinopril",
+            "Amlodipine",
+            "Furosemide",
+            "Spironolactone",
+            "Ranitidine",
+            "Lansoprazole",
+            "Azithromycin",
+            "Ciprofloxacin",
+            "Doxycycline",
+            "Prednisolone",
+            "Betamethasone",
+            "Salbutamol",
+            "Budesonide"
+        ];
+
+        // Hàm xử lý gợi ý tên thuốc
+        function setupMedicineAutocomplete($container) {
+            const $input = $container.find('.medicine-name');
+            const $suggestBox = $container.find('.suggestion-list');
+
+            $input.on('input', function() {
+                const value = $(this).val().toLowerCase().trim();
+                $suggestBox.empty().hide();
+
+                if (value.length >= 2) {
+                    const matches = drugList.filter(drug =>
+                        drug.toLowerCase().includes(value)
+                    );
+
+                    if (matches.length > 0) {
+                        matches.slice(0, 10).forEach(match => {
+                            const $item = $('<li class="list-group-item list-group-item-action" style="cursor:pointer;"></li>')
+                                .text(match)
+                                .on('click', function() {
+                                    $input.val(match);
+                                    $suggestBox.hide();
+                                    updateMedicinesData();
+                                });
+                            $suggestBox.append($item);
+                        });
+
+                        $suggestBox.show();
+                    }
+                }
+            });
+
+            // Ẩn gợi ý khi click ra ngoài
+            $(document).on('click', function(e) {
+                if (!$(e.target).closest($container).length) {
+                    $suggestBox.hide();
+                }
+            });
+        }
+
+        // Hàm cập nhật dữ liệu thuốc vào hidden field
+        function updateMedicinesData() {
+            const medicines = [];
+
+            $('#medicine-container .medicine-item').each(function() {
+                const $item = $(this);
+                const name = $item.find('.medicine-name').val().trim();
+                const type = $item.find('.medicine-type').val();
+                const dosage = $item.find('.medicine-dosage').val().trim();
+                const quantity = $item.find('.medicine-quantity').val();
+                const frequency = $item.find('.medicine-frequency').val();
+                const timing = $item.find('.medicine-timing').val();
+
+                if (name) {
+                    let medicineStr = name;
+                    if (dosage) medicineStr += ` ${dosage}`;
+                    if (type) medicineStr += ` ${type}`;
+                    if (quantity && frequency) {
+                        medicineStr += `: ${quantity} ${type || 'viên'} x ${frequency} lần/ngày`;
+                    }
+                    if (timing) medicineStr += ` (${timing})`;
+
+                    medicines.push(medicineStr);
+                }
+            });
+
+            $('#medicines-data').val(medicines.join('\n'));
+        }
+
+        // Hàm thêm thuốc mới
+        function addMedicineItem() {
+            const medicineHtml = `
+                <div class="medicine-item mb-2 p-3 border rounded">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <label class="form-label">Tên thuốc</label>
+                            <div class="position-relative">
+                                <input type="text" class="form-control medicine-name"
+                                       placeholder="Nhập tên thuốc..." autocomplete="off">
+                                <ul class="suggestion-list list-group position-absolute bg-white shadow"
+                                    style="z-index:1000; max-height: 200px; overflow-y: auto; display: none;"></ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Dạng thuốc</label>
+                            <select class="form-select medicine-type">
+                                <option value="">Chọn dạng thuốc</option>
+                                <option value="viên">Viên</option>
+                                <option value="hộp">Hộp</option>
+                                <option value="chai">Chai</option>
+                                <option value="gói">Gói</option>
+                                <option value="ống">Ống</option>
+                                <option value="lọ">Lọ</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row mt-2">
+                        <div class="col-md-4">
+                            <label class="form-label">Liều lượng</label>
+                            <input type="text" class="form-control medicine-dosage"
+                                   placeholder="VD: 500mg">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Số lượng/lần</label>
+                            <input type="number" class="form-control medicine-quantity"
+                                   placeholder="1" min="1">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Số lần/ngày</label>
+                            <select class="form-select medicine-frequency">
+                                <option value="">Chọn tần suất</option>
+                                <option value="1">1 lần/ngày</option>
+                                <option value="2">2 lần/ngày</option>
+                                <option value="3">3 lần/ngày</option>
+                                <option value="4">4 lần/ngày</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row mt-2">
+                        <div class="col-md-8">
+                            <label class="form-label">Thời gian uống</label>
+                            <select class="form-select medicine-timing">
+                                <option value="">Chọn thời gian uống</option>
+                                <option value="trước ăn">Trước ăn</option>
+                                <option value="sau ăn">Sau ăn</option>
+                                <option value="trong lúc ăn">Trong lúc ăn</option>
+                                <option value="khi đói">Khi đói</option>
+                                <option value="trước khi ngủ">Trước khi ngủ</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4 d-flex align-items-end">
+                            <button type="button" class="btn btn-danger btn-sm remove-medicine">
+                                <i class="fas fa-trash"></i> Xóa
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            const $newItem = $(medicineHtml);
+            $('#medicine-container').append($newItem);
+
+            // Setup autocomplete cho item mới
+            setupMedicineAutocomplete($newItem);
+
+            // Update visibility của nút xóa
+            updateRemoveButtons();
+        }
+
+        // Hàm cập nhật hiển thị nút xóa
+        function updateRemoveButtons() {
+            const $items = $('#medicine-container .medicine-item');
+            if ($items.length > 1) {
+                $items.find('.remove-medicine').show();
+            } else {
+                $items.find('.remove-medicine').hide();
+            }
+        }
+
+        // Khởi tạo
+        $(document).ready(function() {
+            // Setup autocomplete cho item đầu tiên
+            setupMedicineAutocomplete($('#medicine-container .medicine-item:first'));
+
+            // Xử lý sự kiện thêm thuốc
+            $('#add-medicine').on('click', function() {
+                addMedicineItem();
+            });
+
+            // Xử lý sự kiện xóa thuốc
+            $(document).on('click', '.remove-medicine', function() {
+                $(this).closest('.medicine-item').remove();
+                updateRemoveButtons();
+                updateMedicinesData();
+            });
+
+            // Cập nhật dữ liệu khi có thay đổi
+            $(document).on('input change', '#medicine-container input, #medicine-container select', function() {
+                updateMedicinesData();
+            });
+
+            // Khởi tạo trạng thái ban đầu
+            updateRemoveButtons();
+        });
+    </script>
+}

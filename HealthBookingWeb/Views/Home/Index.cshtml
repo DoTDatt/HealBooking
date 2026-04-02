@@ -1,0 +1,515 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+
+<!-- PHẦN HỎI NHANH -->
+<section class="quick-ask-section">
+    <h2>Hỏi nhanh, đáp chuẩn - Đặt khám dễ dàng</h2>
+    <div class="quick-search-box d-flex justify-content-between align-items-center">
+        <input type="text" placeholder="Hỏi Trợ lý AI cách đặt lịch khám" />
+        <button><span>➤</span></button>
+    </div>
+    <div class="quick-options">
+        <span>🏥 Chọn bệnh viện/phòng khám</span>
+        <span>👨‍⚕️ Khám chuyên khoa/bác sĩ</span>
+    </div>
+
+    <div class="question-list">
+        <div class="question-item">Bác sĩ khoa Mắt Bệnh viện Thu Cúc <span>+</span></div>
+        <div class="question-item">Lịch khám bác sĩ Nhi viện Việt Đức <span>+</span></div>
+        <div class="question-item">Đăng ký khám viện City cần giấy tờ gì? <span>+</span></div>
+        <div class="question-item">Bệnh viện Nhiệt đới Trung ương khám đến mấy giờ? <span>+</span></div>
+        <div class="question-item">Giờ làm việc Bệnh viện Chợ Rẫy <span>+</span></div>
+        <div class="question-item">Tôi có dấu hiệu tiểu đường nên khám chuyên khoa nào? <span>+</span></div>
+    </div>
+</section>
+
+<!-- PHẦN DỊCH VỤ -->
+<<section class="highlighted-services-section container my-5">
+    <h2 class="text-center fw-bold mb-4" style="color: #0077cc;">🌟 Dịch vụ nổi bật</h2>
+    <div class="row justify-content-center g-4">
+
+        <!-- Khám chuyên khoa -->
+        <div class="col-md-4">
+            <a href="/Specialty" class="text-decoration-none">
+                <div class="highlight-box gradient-specialty">
+                    <div class="icon-wrap">🩺</div>
+                    <h5 class="fw-bold mt-3">Đặt lịch khám</h5>
+                    <p>Chọn đúng bác sĩ, đúng chuyên khoa để chẩn đoán chính xác và điều trị hiệu quả.</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Cơ sở y tế -->
+        <div class="col-md-4">
+            <a href="/MedicalFacility" class="text-decoration-none">
+                <div class="highlight-box gradient-facility">
+                    <div class="icon-wrap">🏨</div>
+                    <h5 class="fw-bold mt-3">Cơ sở y tế</h5>
+                    <p>Danh sách bệnh viện và phòng khám uy tín hàng đầu Việt Nam.</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Cẩm nang sức khỏe -->
+        <div class="col-md-4">
+            <a href="/Article" class="text-decoration-none">
+                <div class="highlight-box gradient-article">
+                    <div class="icon-wrap">📚</div>
+                    <h5 class="fw-bold mt-3">Cẩm nang sức khỏe</h5>
+                    <p>Kiến thức y học chuẩn xác, giúp bạn chủ động bảo vệ sức khỏe mỗi ngày.</p>
+                </div>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- PHẦN CHUYÊN KHOA -->
+<section class="container mb-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h4 class="fw-bold">Chuyên khoa</h4>
+        <a href="#" class="btn btn-sm" style="background:#b3e5fc; font-weight: 500;">Xem thêm</a>
+    </div>
+    <div class="row g-3">
+        <div class="col-md-4">
+            <div class="specialty-card text-center p-3 rounded shadow-sm">
+                <img src="~/images/xuongkhop.jpg" class="img-fluid" alt="Cơ Xương Khớp" />
+                <p class="mt-2 mb-0 fw-medium">Cơ Xương Khớp</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="specialty-card text-center p-3 rounded shadow-sm">
+                <img src="~/images/thankinh.jpg" class="img-fluid" alt="Thần kinh" />
+                <p class="mt-2 mb-0 fw-medium">Thần kinh</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="specialty-card text-center p-3 rounded shadow-sm">
+                <img src="~/images/tieuhoa.jpg" class="img-fluid" alt="Tiêu hóa" />
+                <p class="mt-2 mb-0 fw-medium">Tiêu hóa</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PHẦN CƠ SỞ Y TẾ -->
+<section class="container mb-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h4 class="fw-bold">Cơ sở y tế</h4>
+        <a href="#" class="btn btn-sm" style="background:#b3e5fc; font-weight: 500;">Xem thêm</a>
+    </div>
+    <div class="row g-3">
+        <div class="col-md-4">
+            <div class="specialty-card text-center p-3 rounded shadow-sm">
+                <img src="~/images/vietduc.png" class="img-fluid" alt="Việt Đức" />
+                <p class="mt-2 mb-0 fw-medium">Bệnh viện Hữu nghị Việt Đức</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="specialty-card text-center p-3 rounded shadow-sm">
+                <img src="~/images/BV-Cho-Ray.jpg" class="img-fluid" alt="Chợ Rẫy" />
+                <p class="mt-2 mb-0 fw-medium">Bệnh viện Chợ Rẫy</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="specialty-card text-center p-3 rounded shadow-sm">
+                <img src="~/images/doctorcheck.png" class="img-fluid" alt="Doctor Check" />
+                <p class="mt-2 mb-0 fw-medium">Doctor Check - Tầm Soát Bệnh Để Sống Thọ Hơn</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PHẦN BÁC SĨ NỔI BẬT -->
+<section class="py-5" style="background-color: #e6f7fb;">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h4 class="fw-bold">Bác sĩ nổi bật</h4>
+            <a href="#" class="btn btn-sm" style="background:#b3e5fc; font-weight: 500;">Xem thêm</a>
+        </div>
+
+        <div id="doctorCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row text-center">
+                        <div class="col-md-3">
+                            <div class="doctor-card">
+                                <img src="~/images/1.jpg" class="rounded-circle mb-2 doctor-img" />
+                                <p class="fw-bold mb-0">Bác sĩ CKII Lê Hồng Anh</p>
+                                <small>Hô hấp - Phổi</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="doctor-card">
+                                <img src="~/images/2.jpg" class="rounded-circle mb-2 doctor-img" />
+                                <p class="fw-bold mb-0">Bác sĩ Đỗ Thành Đạt</p>
+                                <small>Vô sinh - Hiếm muộn</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="doctor-card">
+                                <img src="~/images/3.jpg" class="rounded-circle mb-2 doctor-img" />
+                                <p class="fw-bold mb-0">PGS.TS.BS Nguyễn Thị Hoài An</p>
+                                <small>Tiêu hóa, Viêm gan</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="doctor-card">
+                                <img src="~/images/4.jpg" class="rounded-circle mb-2 doctor-img" />
+                                <p class="fw-bold mb-0">GS.TS Hà Văn Quyết</p>
+                              
+                                <small>Tai Mũi Họng, Nhi khoa</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="row text-center">
+                        <div class="col-md-3">
+                            <div class="doctor-card">
+                                <img src="~/images/5.jpg" class="rounded-circle mb-2 doctor-img" />
+                                <p class="fw-bold mb-0">BS Nguyễn Thị Ngọc Nga</p>
+                                <small>Sản phụ khoa</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="doctor-card">
+                                <img src="~/images/6.jpg" class="rounded-circle mb-2 doctor-img" />
+                                <p class="fw-bold mb-0">BS Hoàng Thị Mỹ Linh</p>
+                                <small>Da liễu</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="doctor-card">
+                                <img src="~/images/7.jpg" class="rounded-circle mb-2 doctor-img" />
+                                <p class="fw-bold mb-0">BS Nguyễn Minh Khang</p>
+                                <small>Nội tổng quát</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="doctor-card">
+                                <img src="~/images/8.jpg" class="rounded-circle mb-2 doctor-img" />
+                                <p class="fw-bold mb-0">BS Phạm Văn Tuấn</p>
+                                <small>Tim mạch</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#doctorCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#doctorCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- KHÁM TỪ XA -->
+<section class="py-5">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h4 class="fw-bold">Khám từ xa</h4>
+            <a href="#" class="btn btn-sm" style="background:#b3e5fc; font-weight: 500;">Xem thêm</a>
+        </div>
+
+        <div id="remoteCareCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row text-center">
+                        <div class="col-md-4">
+                            <div class="tele-card">
+                                <div class="position-relative">
+                                    <img src="~/images/timach.png" class="w-100 rounded-4 tele-img" />
+                                    <span class="video-icon bg-warning text-white p-1 rounded" style="position:absolute;top:10px;left:10px;">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </span>
+                                </div>
+                                <p class="mt-3 fw-semibold">Bác sĩ Tim mạch từ xa</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="tele-card">
+                                <div class="position-relative">
+                                    <img src="~/images/taimuihong.jpg" class="w-100 rounded-4 tele-img" />
+                                    <span class="video-icon bg-warning text-white p-1 rounded" style="position:absolute;top:10px;left:10px;">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </span>
+                                </div>
+                                <p class="mt-3 fw-semibold">Bác sĩ Tai-Mũi-Họng từ xa</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="tele-card">
+                                <div class="position-relative">
+                                    <img src="~/images/thankinh2.png" class="w-100 rounded-4 tele-img" />
+                                    <span class="video-icon bg-warning text-white p-1 rounded" style="position:absolute;top:10px;left:10px;">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </span>
+                                </div>
+                                <p class="mt-3 fw-semibold">Bác sĩ Thần kinh từ xa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="row text-center">
+                        <div class="col-md-4">
+                            <div class="tele-card">
+                                <div class="position-relative">
+                                    <img src="~/images/tieuhoa2.png" class="w-100 rounded-4 tele-img" />
+                                    <span class="video-icon bg-warning text-white p-1 rounded" style="position:absolute;top:10px;left:10px;">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </span>
+                                </div>
+                                <p class="mt-3 fw-semibold">Bác sĩ Tiêu hóa từ xa</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="tele-card">
+                                <div class="position-relative">
+                                    <img src="~/images/noitiet.jpg" class="w-100 rounded-4 tele-img" />
+                                    <span class="video-icon bg-warning text-white p-1 rounded" style="position:absolute;top:10px;left:10px;">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </span>
+                                </div>
+                                <p class="mt-3 fw-semibold">Bác sĩ Nội tiết từ xa</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="tele-card">
+                                <div class="position-relative">
+                                    <img src="~/images/dalieu.jpg" class="w-100 rounded-4 tele-img" />
+                                    <span class="video-icon bg-warning text-white p-1 rounded" style="position:absolute;top:10px;left:10px;">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </span>
+                                </div>
+                                <p class="mt-3 fw-semibold">Bác sĩ Da liễu từ xa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#remoteCareCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#remoteCareCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+            </button>
+        </div>
+    </div>
+</section>
+
+
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Hỏi nhanh */
+    .quick-ask-section {
+        background-color: #b3e5fc;
+        padding: 50px 0 30px;
+        text-align: center;
+    }
+
+        .quick-ask-section h2 {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #000;
+        }
+
+    .quick-search-box {
+        background-color: white;
+        border-radius: 15px;
+        padding: 20px;
+        width: 90%;
+        max-width: 800px;
+        margin: 0 auto 30px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+        .quick-search-box input[type="text"] {
+            border: none;
+            width: 80%;
+            padding: 10px;
+            font-size: 1rem;
+            outline: none;
+            color: #666;
+        }
+
+        .quick-search-box button {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: #999;
+            cursor: pointer;
+        }
+
+    .quick-options {
+        margin-top: 15px;
+        color: #444;
+        font-size: 0.95rem;
+    }
+
+        .quick-options span {
+            margin: 0 10px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+    .question-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .question-item {
+        width: 45%;
+        min-width: 250px;
+        text-align: left;
+        border-bottom: 1px solid white;
+        padding: 10px 0;
+        font-size: 0.95rem;
+        color: #fff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+        .question-item:hover {
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+    /* Dịch vụ toàn diện */
+    .highlighted-services-section {
+        background: #f0faff;
+        border-radius: 20px;
+        padding: 50px 30px;
+        box-shadow: 0 0 20px rgba(0, 123, 255, 0.1);
+    }
+
+    .highlight-box {
+        background: white;
+        border-radius: 16px;
+        padding: 30px 20px;
+        text-align: center;
+        color: #333;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        min-height: 280px;
+    }
+
+        .highlight-box:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+        }
+
+    .icon-wrap {
+        font-size: 3rem;
+        background-color: #ffffff88;
+        border-radius: 50%;
+        width: 70px;
+        height: 70px;
+        line-height: 70px;
+        margin: 0 auto;
+        color: #007bff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Màu nền chuyển sắc khác nhau cho từng dịch vụ */
+    .gradient-specialty {
+        background: linear-gradient(145deg, #dff9fb, #a3d8f4);
+    }
+
+    .gradient-facility {
+        background: linear-gradient(145deg, #fceabb, #f8b500);
+    }
+
+    .gradient-article {
+        background: linear-gradient(145deg, #d4fc79, #96e6a1);
+    }
+
+
+    .specialty-card {
+        background-color: #ffffff;
+        border: 1px solid #e0e6ed;
+        border-radius: 12px;
+        transition: all 0.3s ease-in-out;
+        height: 100%;
+    }
+
+        .specialty-card:hover {
+            background-color: #e6f4fc;
+            cursor: pointer;
+            transform: translateY(-2px);
+        }
+
+        .specialty-card img {
+            max-height: 130px;
+            object-fit: contain;
+        }
+
+    .doctor-img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+    }
+
+    .doctor-card {
+        padding: 15px;
+        background-color: white;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+    }
+
+        .doctor-card:hover {
+            background-color: #d2f0fa;
+            transform: translateY(-5px);
+            cursor: pointer;
+        }
+
+    .tele-card {
+        background: #fff;
+        padding: 10px;
+        border-radius: 12px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        transition: all 0.3s ease-in-out;
+    }
+
+        .tele-card:hover {
+            transform: scale(1.02);
+            background: #f0fbff;
+        }
+
+    .tele-img {
+        height: 180px;
+        object-fit: contain; /* hoặc cover tùy vào icon hay ảnh thật */
+        background-color: #fff;
+    }
+
+</style>

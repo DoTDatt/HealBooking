@@ -1,0 +1,32 @@
+﻿@model List<HealthBookingWeb.Models.User>
+@{
+    ViewData["Title"] = "Quản lý người dùng";
+}
+
+<h2>👤 Danh sách người dùng</h2>
+
+<table class="table table-bordered">
+    <thead class="table-light">
+        <tr>
+            <th>#</th>
+            <th>Họ tên</th>
+            <th>Email</th>
+            <th>Vai trò</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model)
+        {
+            <tr>
+                <td>@user.UserId</td>
+                <td>@user.FullName</td>
+                <td>@user.Email</td>
+                <td>@user.Role</td>
+                <td>
+                    <a class="btn btn-sm btn-warning" asp-action="EditRole" asp-route-id="@user.UserId">✏️ Đổi quyền</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

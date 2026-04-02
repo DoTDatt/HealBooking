@@ -1,0 +1,30 @@
+﻿@model HealthBookingWeb.Models.User
+@{
+    ViewData["Title"] = "Đăng ký";
+}
+
+<div class="container col-md-5 mt-5">
+    <h3 class="fw-bold text-center mb-4">📝 Đăng ký tài khoản</h3>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">@ViewBag.Error</div>
+    }
+
+    <form method="post">
+        <div class="mb-3">
+            <label>Họ tên</label>
+            <input type="text" name="FullName" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label>Email</label>
+            <input type="email" name="Email" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label>Mật khẩu</label>
+            <input type="password" name="Password" class="form-control" required />
+        </div>
+       
+        <button type="submit" class="btn btn-success w-100">Đăng ký</button>
+    </form>
+</div>

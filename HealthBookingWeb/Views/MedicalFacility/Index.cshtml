@@ -1,0 +1,40 @@
+﻿@model List<HealthBookingWeb.Models.MedicalFacility>
+@{
+    ViewData["Title"] = "Danh sách bệnh viện";
+}
+
+<div class="container mt-4">
+    <h2 class="fw-bold mb-4">🏥 Danh sách cơ sở y tế</h2>
+    <div class="row g-4">
+        @foreach (var facility in Model)
+        {
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm facility-card">
+                    <img src="@Url.Content(facility.LogoUrl ?? "~/images/hospital-default.jpg")"
+                         class="card-img-top p-3" style="height:160px; object-fit:contain;" alt="@facility.Name" />
+
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold mb-1">@facility.Name</h5>
+                        
+                       
+
+                        <a asp-action="Details" asp-route-id="@facility.MedicalFacilityId"
+                           class="btn btn-outline-primary btn-sm mt-3 w-100">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+<style>
+    .facility-card {
+        border-radius: 12px;
+        transition: all 0.3s ease-in-out;
+    }
+
+        .facility-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 123, 255, 0.1);
+        }
+</style>
+

@@ -1,0 +1,28 @@
+﻿@model IEnumerable<Specialty>
+
+<h2 class="mb-4 fw-bold text-primary">📚 Chọn chuyên khoa</h2>
+
+<div class="row">
+    @foreach (var s in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <a asp-action="ChiTiet" asp-route-id="@s.SpecialtyId" class="text-decoration-none">
+                <div class="card shadow-sm hover-shadow h-100">
+                    <div class="card-body text-center">
+                        <div class="mb-2" style="font-size: 2rem;">🩺</div>
+                        <h5 class="card-title text-dark fw-semibold">@s.Name</h5>
+                    </div>
+                </div>
+            </a>
+        </div>
+    }
+</div>
+
+<style>
+      .hover-shadow:hover {
+          transform: translateY(-4px);
+          transition: all 0.2s ease;
+          box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      }
+
+</style>

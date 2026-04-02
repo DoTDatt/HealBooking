@@ -1,0 +1,503 @@
+﻿@model HealthBookingWeb.Models.PatientProfile
+@{
+    var medicalRecords = ViewBag.MedicalRecords as List<HealthBookingWeb.Models.MedicalRecord> ?? new List<HealthBookingWeb.Models.MedicalRecord>();
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông tin hồ sơ bệnh nhân</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .profile-container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .profile-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 20px;
+            padding: 2rem;
+            color: white;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .profile-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+            .profile-header h2 {
+                font-size: 2.5rem;
+                font-weight: 700;
+                margin-bottom: 0.5rem;
+                text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            }
+
+            .profile-header .subtitle {
+                font-size: 1.1rem;
+                opacity: 0.9;
+                font-weight: 300;
+            }
+
+        .avatar-section {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .avatar-placeholder {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.2);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: rgba(255,255,255,0.8);
+            border: 4px solid rgba(255,255,255,0.3);
+            margin-bottom: 1rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+            .info-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+            .info-item:last-child {
+                margin-bottom: 0;
+            }
+
+        .info-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+            .info-icon i {
+                color: white;
+                font-size: 1.1rem;
+            }
+
+        .info-content {
+            flex: 1;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #495057;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.3rem;
+        }
+
+        .info-value {
+            color: #212529;
+            font-size: 1.1rem;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        .medical-history {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-top: 1rem;
+        }
+
+            .medical-history .info-label {
+                color: #856404;
+            }
+
+            .medical-history .info-value {
+                color: #856404;
+                font-style: italic;
+            }
+
+        .action-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .btn-custom {
+            padding: 0.75rem 2rem;
+            border-radius: 25px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-edit {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+            .btn-edit:hover {
+                background: linear-gradient(135deg, #764ba2, #667eea);
+                transform: translateY(-2px);
+                box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+                color: white;
+            }
+
+        .btn-print {
+            background: linear-gradient(135deg, #11998e, #38ef7d);
+            color: white;
+        }
+
+            .btn-print:hover {
+                background: linear-gradient(135deg, #38ef7d, #11998e);
+                transform: translateY(-2px);
+                box-shadow: 0 8px 20px rgba(17, 153, 142, 0.4);
+                color: white;
+            }
+
+        .btn-back {
+            background: linear-gradient(135deg, #fd79a8, #fdcb6e);
+            color: white;
+        }
+
+            .btn-back:hover {
+                background: linear-gradient(135deg, #fdcb6e, #fd79a8);
+                transform: translateY(-2px);
+                box-shadow: 0 8px 20px rgba(253, 121, 168, 0.4);
+                color: white;
+            }
+
+        .profile-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 2px solid rgba(255,255,255,0.3);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .alert-info {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+            .alert-info .alert-icon {
+                font-size: 1.2rem;
+                margin-right: 0.5rem;
+            }
+
+        @@media (max-width: 768px) {
+            .profile-card
+
+        {
+            padding: 1.5rem;
+        }
+
+        .profile-header h2 {
+            font-size: 2rem;
+        }
+
+        .info-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .action-buttons {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .profile-meta {
+            flex-direction: column;
+            gap: 0.5rem;
+            text-align: center;
+        }
+
+        }
+
+        /* Print styles */
+        @@media print {
+            .action-buttons
+
+        {
+            display: none;
+        }
+
+        .profile-card {
+            background: white !important;
+            color: black !important;
+            box-shadow: none !important;
+        }
+
+        .info-card {
+            box-shadow: none !important;
+            border: 1px solid #ddd !important;
+        }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+        @if (ViewBag.SuccessMessage != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                <i class="fas fa-check-circle alert-icon"></i>
+                @ViewBag.SuccessMessage
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        @if (ViewBag.ErrorMessage != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                <i class="fas fa-exclamation-circle alert-icon"></i>
+                @ViewBag.ErrorMessage
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        <div class="profile-card">
+            <div class="profile-header">
+                <h2><i class="fas fa-user-circle"></i> Thông tin hồ sơ</h2>
+                <p class="subtitle">Quản lý thông tin cá nhân của bạn</p>
+            </div>
+
+            <div class="avatar-section">
+                <div class="avatar-placeholder">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h3 style="margin: 0; font-weight: 600;">
+                    @(Model?.User?.FullName ?? "Chưa có tên")
+                </h3>
+            </div>
+
+            <div class="profile-meta">
+                <span><i class="fas fa-id-card"></i> ID: #@Model.PatientProfileId</span>
+                
+            </div>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="info-content">
+                        <div class="info-label">Họ và tên</div>
+                        <div class="info-value">@(Model?.User?.FullName ?? "Chưa cập nhật")</div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-venus-mars"></i>
+                    </div>
+                    <div class="info-content">
+                        <div class="info-label">Giới tính</div>
+                        <div class="info-value">@(Model?.Gender ?? "Chưa cập nhật")</div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <div class="info-content">
+                        <div class="info-label">Ngày sinh</div>
+                        <div class="info-value">
+                            @if (Model?.DateOfBirth != null && Model.DateOfBirth != default(DateTime))
+                            {
+                                @Model.DateOfBirth.ToString("dd/MM/yyyy")
+                                <small class="text-muted">
+                                    (@((DateTime.Now.Year - Model.DateOfBirth.Year)) tuổi)
+                                </small>
+                            }
+                            else
+                            {
+                                <span class="text-muted">Chưa cập nhật</span>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <div class="info-label">Địa chỉ</div>
+                        <div class="info-value">@(Model?.Address ?? "Chưa cập nhật")</div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="info-content">
+                        <div class="info-label">Số điện thoại</div>
+                        <div class="info-value">@(Model?.PhoneNumber ?? "Chưa cập nhật")</div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="info-content">
+                        <div class="info-label">Email</div>
+                        <div class="info-value">@(Model?.User?.Email ?? "Chưa cập nhật")</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="medical-history">
+            <div class="info-item" style="background: transparent; border: none; margin: 0;">
+                <div class="info-icon" style="background: linear-gradient(135deg, #f39c12, #e67e22);">
+                    <i class="fas fa-notes-medical"></i>
+                </div>
+                <div class="info-content">
+                    <div class="info-label">Tiền sử bệnh</div>
+                    <div class="info-value">
+                        @if (string.IsNullOrEmpty(Model?.MedicalHistory))
+                        {
+                            <span class="text-muted">Không có tiền sử bệnh đặc biệt</span>
+                        }
+                        else
+                        {
+                            @Model.MedicalHistory
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            @{
+                var currentRole = Context.Session.GetString("Role");
+                var currentUserId = Context.Session.GetString("UserId");
+            }
+
+            @if (currentRole == "Patient" && currentUserId == Model?.UserId.ToString())
+            {
+                <a href="@Url.Action("Edit", "PatientProfile")" class="btn-custom btn-edit">
+                    <i class="fas fa-edit"></i> Chỉnh sửa thông tin
+                </a>
+            }
+            else if (currentRole == "Doctor" || currentRole == "Admin")
+            {
+                <a href="@Url.Action("Edit", "PatientProfile", new { id = Model?.PatientProfileId })" class="btn-custom btn-edit">
+                    <i class="fas fa-edit"></i> Chỉnh sửa hồ sơ
+                </a>
+                <a href="@Url.Action("Index", "PatientProfile")" class="btn-custom btn-back">
+                    <i class="fas fa-arrow-left"></i> Quay lại danh sách
+                </a>
+            }
+
+            <button class="btn-custom btn-print" onclick="printProfile()">
+                <i class="fas fa-print"></i> In hồ sơ
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function printProfile() {
+            // Hide action buttons for printing
+            const actionButtons = document.querySelector('.action-buttons');
+            const originalDisplay = actionButtons.style.display;
+            actionButtons.style.display = 'none';
+
+            // Print the page
+            window.print();
+
+            // Restore action buttons after printing
+            actionButtons.style.display = originalDisplay;
+        }
+
+        // Add animation on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.info-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+
+                setTimeout(() => {
+                    card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+
+            // Auto-hide alerts after 5 seconds
+            const alerts = document.querySelectorAll('.alert');
+            alerts.forEach(alert => {
+                setTimeout(() => {
+                    const bsAlert = new bootstrap.Alert(alert);
+                    bsAlert.close();
+                }, 5000);
+            });
+        });
+
+        // Add confirmation for sensitive actions
+        document.addEventListener('click', function(e) {
+            if (e.target.closest('.btn-edit') && e.target.closest('.btn-edit').textContent.includes('Chỉnh sửa')) {
+                // You can add confirmation here if needed
+                // return confirm('Bạn có muốn chỉnh sửa thông tin hồ sơ không?');
+            }
+        });
+    </script>
+</body>
+</html>

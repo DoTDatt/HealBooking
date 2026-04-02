@@ -1,0 +1,264 @@
+﻿@model List<Schedule>
+@{
+    ViewData["Title"] = "Đặt lịch khám";
+    var schedules = ViewBag.Schedules as List<Schedule>;
+    var doctor = ViewBag.Doctor as DoctorProfile;
+    var bookingCounts = ViewBag.BookingCounts as Dictionary<int, int>;
+
+    var startOfWeek = DateTime.Today;
+    var daysOfWeek = Enumerable.Range(0, 7).Select(offset => startOfWeek.AddDays(offset)).ToList();
+}
+
+<div class="container col-md-8 mt-5">
+    <h3 class="fw-bold text-center mb-4">🩺 Đặt lịch khám</h3>
+
+    @if (doctor != null)
+    {
+        <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title mb-1 fw-bold">@doctor.User.FullName</h5>
+                <p class="mb-1"><strong>Chuyên khoa:</strong> @doctor.Specialty.Name</p>
+                <p class="mb-1"><strong>Kinh nghiệm:</strong> @doctor.ExperienceYears năm</p>
+                <p class="mb-0"><strong>Cơ sở:</strong> @doctor.MedicalFacility?.Name</p>
+            </div>
+        </div>
+    }
+
+    @if (schedules == null || !schedules.Any())
+    {
+        <div class="alert alert-warning text-center">Không còn khung giờ trống cho bác sĩ này! 😢</div>
+    }
+    else
+    {
+        <form method="post" asp-action="Book" asp-controller="Doctor">
+            <input type="hidden" name="doctorId" value="@doctor?.DoctorProfileId" />
+
+            <div class="mb-3 row align-items-end">
+                <div class="col-md-6">
+                    <label class="form-label">🔎 Tìm theo ngày</label>
+                    <input type="date" class="form-control" id="filterDate" />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">⏰ Tìm theo khung giờ</label>
+                    <select class="form-select" id="filterTime">
+                        <option value="">-- Tất cả --</option>
+                        @foreach (var time in schedules.Select(s => s.TimeSlot).Distinct())
+                        {
+                            <option value="@time">@time</option>
+                        }
+                    </select>
+                </div>
+            </div>
+
+            <div id="scheduleContainer">
+                @foreach (var day in daysOfWeek)
+                {
+                    var daySchedules = schedules
+                    .Where(s => s.Date.Date == day.Date)
+                    .OrderBy(s => s.TimeSlot)
+                    .ToList();
+
+                    if (daySchedules.Any())
+                    {
+                        var dayLabel = day.DayOfWeek switch
+                        {
+                            DayOfWeek.Monday => "Thứ 2",
+                            DayOfWeek.Tuesday => "Thứ 3",
+                            DayOfWeek.Wednesday => "Thứ 4",
+                            DayOfWeek.Thursday => "Thứ 5",
+                            DayOfWeek.Friday => "Thứ 6",
+                            DayOfWeek.Saturday => "Thứ 7",
+                            DayOfWeek.Sunday => "Chủ nhật",
+                            _ => "Không rõ"
+                        };
+
+                        <h6 class="text-primary fw-bold mt-4 mb-2">
+                            @dayLabel (@day.ToString("dd/MM/yyyy"))
+                        </h6>
+
+                        <div class="timeslot-grid">
+                            @foreach (var s in daySchedules)
+                            {
+                                var id = $"slot_{s.ScheduleId}";
+
+                                var startTimeStr = s.TimeSlot.Split('-')[0].Trim(); // e.g. "13:00"
+                                var startTime = TimeSpan.Parse(startTimeStr);
+                                var slotStartDateTime = s.Date.Date.Add(startTime);
+                                var isExpired = slotStartDateTime < DateTime.Now;
+
+                                var bookedCount = bookingCounts != null && bookingCounts.ContainsKey(s.ScheduleId)
+                                ? bookingCounts[s.ScheduleId]
+                                : 0;
+
+                                var maxCapacity = 3;
+                                var isFull = bookedCount >= maxCapacity;
+
+                                var slotClass = "slot-box";
+                                if (isFull) slotClass += " booked";
+                                if (isExpired) slotClass += " expired";
+
+                                <div class="slot-wrapper" data-date="@s.Date.ToString("yyyy-MM-dd")" data-time="@s.TimeSlot">
+                                    <label class="@slotClass" for="@id">
+                                        @if (!isExpired && !isFull)
+                                        {
+                                            <input type="radio" name="scheduleId" value="@s.ScheduleId" id="@id" required hidden />
+                                        }
+
+                                        <span>
+                                            @s.TimeSlot
+                                            <small class="d-block @(isFull ? "text-danger" : "text-success")">
+                                                👤 @bookedCount / 3 bệnh nhân
+                                            </small>
+
+                                            @if (isFull)
+                                            {
+                                                <small class="text-danger d-block">🔒 Đã đầy</small>
+                                            }
+                                            else if (isExpired)
+                                            {
+                                                <small class="text-secondary d-block">⏰ Hết hạn</small>
+                                            }
+                                        </span>
+                                    </label>
+                                </div>
+                            }
+
+                            }
+                        </div>
+                    }
+                }
+            </div>
+
+            <div class="mb-3 mt-4">
+                <label class="form-label">📍 Hình thức khám</label>
+                <select name="appointmentType" class="form-select" readonly>
+                    <option value="Onsite" selected>Khám trực tiếp</option>
+                </select>
+                <input type="hidden" name="appointmentType" value="Onsite" />
+            </div>
+
+            <button type="submit" class="btn btn-success w-100 mt-2">
+                ✅ Xác nhận đặt lịch
+            </button>
+        </form>
+    }
+</div>
+
+<style>
+    .timeslot-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 12px;
+    }
+
+    .slot-box {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+        border: 2px solid #198754;
+        border-radius: 8px;
+        background-color: #f6fff8;
+        cursor: pointer;
+        font-weight: 500;
+        transition: all 0.2s;
+    }
+
+        .slot-box:hover {
+            background-color: #e0f8e8;
+        }
+
+    input[type="radio"]:checked + span {
+        background-color: #198754;
+        color: white;
+        padding: 10px;
+        border-radius: 6px;
+    }
+
+    .slot-box.booked {
+        background-color: #fff5f5;
+        border-color: #dc3545;
+        color: #dc3545;
+        cursor: not-allowed;
+        pointer-events: none;
+        opacity: 0.7;
+    }
+
+    .slot-box.expired {
+        background-color: #eeeeee;
+        border-color: #999;
+        color: #999;
+        cursor: not-allowed;
+        pointer-events: none;
+        opacity: 0.6;
+    }
+</style>
+
+@section Scripts {
+    <script>
+        const dateInput = document.getElementById("filterDate");
+        const timeSelect = document.getElementById("filterTime");
+        const slotWrappers = document.querySelectorAll(".slot-wrapper");
+
+        const alertContainer = document.createElement("div");
+        alertContainer.className = "alert alert-danger mt-3 text-center";
+        alertContainer.style.display = "none";
+        alertContainer.id = "dateOutOfRangeAlert";
+        document.getElementById("scheduleContainer").before(alertContainer);
+
+        const validDates = Array.from(slotWrappers).map(slot => slot.getAttribute("data-date"));
+        const minDate = validDates.length ? new Date(Math.min(...validDates.map(d => new Date(d)))) : null;
+        const maxDate = validDates.length ? new Date(Math.max(...validDates.map(d => new Date(d)))) : null;
+
+        function formatDate(d) {
+            const dd = String(d.getDate()).padStart(2, '0');
+            const mm = String(d.getMonth() + 1).padStart(2, '0');
+            const yyyy = d.getFullYear();
+            return `${dd}/${mm}/${yyyy}`;
+        }
+
+        function filterSlots() {
+            const selectedDate = dateInput.value;
+            const selectedTime = timeSelect.value;
+
+            const selectedDateOnly = selectedDate ? new Date(selectedDate) : null;
+
+            let inRange = false;
+            let foundAny = false;
+
+            slotWrappers.forEach(slot => {
+                const slotDate = slot.getAttribute("data-date");
+                const slotTime = slot.getAttribute("data-time");
+
+                const matchDate = !selectedDate || selectedDate === slotDate;
+                const matchTime = !selectedTime || selectedTime === slotTime;
+
+                const visible = matchDate && matchTime;
+                slot.style.display = visible ? "block" : "none";
+
+                if (visible) {
+                    foundAny = true;
+                }
+            });
+
+            if (selectedDateOnly) {
+                const isOutOfRange = selectedDateOnly < minDate || selectedDateOnly > maxDate;
+                if (isOutOfRange || !foundAny) {
+                    alertContainer.innerHTML =
+                        `⚠️ Rất tiếc, chúng tôi chưa có lịch cho ngày này. Vui lòng chọn lại trong khoảng
+                        <strong>${formatDate(minDate)} - ${formatDate(maxDate)}</strong>.`;
+                    alertContainer.style.display = "block";
+                } else {
+                    alertContainer.style.display = "none";
+                }
+            } else {
+                alertContainer.style.display = "none";
+            }
+        }
+
+        dateInput.addEventListener("change", filterSlots);
+        timeSelect.addEventListener("change", filterSlots);
+    </script>
+}
+
+

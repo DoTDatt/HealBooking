@@ -1,0 +1,429 @@
+﻿@model IEnumerable<HealthBookingWeb.Models.MedicalRecord>
+
+@{
+    ViewData["Title"] = "Danh sách bệnh án";
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <div class="page-title-box">
+                <h4 class="page-title">Danh sách bệnh án</h4>
+                <div class="page-title-right">
+                    <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Trang chủ</a></li>
+                        <li class="breadcrumb-item active">Bệnh án</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <div class="row mb-3">
+                        <div class="col-lg-8">
+                            <form method="get" class="d-flex">
+                                <input type="text" name="search" class="form-control me-2" placeholder="Tìm kiếm theo tên hoặc email bệnh nhân..." value="@ViewBag.Search">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-search"></i> Tìm kiếm
+                                </button>
+                            </form>
+                        </div>
+                        <div class="col-lg-4 text-end">
+                            @if (Context.Session.GetString("Role") == "Doctor")
+                            {
+                                <a href="@Url.Action("ChooseBooking", "MedicalRecord")" class="btn btn-success">
+                                    <i class="fas fa-plus"></i> Tạo bệnh án mới
+                                </a>
+                            }
+                        </div>
+                    </div>
+
+                    @if (TempData["Success"] != null)
+                    {
+                        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                            <i class="fas fa-check-circle"></i> @TempData["Success"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    <div class="table-responsive">
+                        <table class="table table-striped table-bordered">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>STT</th>
+                                    <th>Bệnh nhân</th>
+                                    <th>Ngày khám</th>
+                                    <th>Chẩn đoán</th>
+                                    <th>Thuốc</th>
+                                    <th>Ngày tạo</th>
+                                    <th>Thao tác</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (Model.Any())
+                                {
+                                    int stt = 1;
+                                    @foreach (var item in Model)
+                                    {
+                                        <tr>
+                                            <td>@stt</td>
+                                            <td>
+                                                <strong>@item.Patient.FullName</strong><br>
+                                                <small class="text-muted">@item.Patient.Email</small>
+                                            </td>
+                                            <td>
+                                                @item.Booking.BookingDate.ToString("dd/MM/yyyy")<br>
+                                                <small class="text-muted">@item.Booking.Schedule.TimeSlot</small>
+                                            </td>
+                                            <td>
+                                                <span class="badge bg-primary">@item.Diagnosis</span>
+                                            </td>
+                                            <td>
+                                                @if (item.Medicines.Length > 50)
+                                                {
+                                                    <span>@item.Medicines.Substring(0, 50)...</span>
+                                                }
+                                                else
+                                                {
+                                                    <span>@item.Medicines</span>
+                                                }
+                                            </td>
+                                            <td>
+                                                @item.CreatedAt.ToString("dd/MM/yyyy HH:mm")
+                                            </td>
+                                            <td>
+                                                <div class="btn-group" role="group">
+                                                    @* <a href="@Url.Action("Details", "MedicalRecord", new { id = item.MedicalRecordId })" *@
+                                                    @*    class="btn btn-sm btn-info"> *@
+                                                    @*     <i class="fas fa-eye"></i> Xem *@
+                                                    @* </a> *@
+                                                    <button type="button" class="btn btn-sm btn-warning"
+                                                            onclick="printMedicalRecord(@item.MedicalRecordId)">
+                                                        <i class="fas fa-print"></i> In
+                                                    </button>
+                                                    <button type="button" class="btn btn-sm btn-success"
+                                                            onclick="downloadMedicalRecord(@item.MedicalRecordId)">
+                                                        <i class="fas fa-download"></i> Tải
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        stt++;
+                                    }
+                                }
+                                else
+                                {
+                                    <tr>
+                                        <td colspan="7" class="text-center">
+                                            <i class="fas fa-inbox fa-3x text-muted mb-3"></i>
+                                            <p class="text-muted">Chưa có bệnh án nào</p>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal hiển thị bệnh án để in -->
+<div class="modal fade" id="printModal" tabindex="-1" aria-labelledby="printModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="printModalLabel">Bệnh án</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div id="printContent">
+                    <!-- Nội dung bệnh án sẽ được load vào đây -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                <button type="button" class="btn btn-primary" onclick="window.print()">
+                    <i class="fas fa-print"></i> In ngay
+                </button>
+                <button type="button" class="btn btn-success" onclick="downloadPDF()">
+                    <i class="fas fa-download"></i> Tải PDF
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .table th {
+        background-color: #495057;
+        color: white;
+        font-weight: 600;
+    }
+
+    .badge {
+        font-size: 0.8em;
+    }
+
+    .btn-sm {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.875rem;
+    }
+
+    .btn-group .btn {
+        margin-right: 2px;
+    }
+
+    /* CSS cho trang in */
+    @@media print {
+        .modal-header, .modal-footer, .btn
+
+    {
+        display: none !important;
+    }
+
+    .modal-body {
+        padding: 0 !important;
+    }
+
+    .modal-content {
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    #printContent {
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+
+    }
+
+    /* CSS cho bệnh án in */
+    .medical-record-print {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        font-family: 'Times New Roman', serif;
+    }
+
+        .medical-record-print .header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+            .medical-record-print .header h1 {
+                font-size: 24px;
+                font-weight: bold;
+                margin: 0;
+                color: #333;
+            }
+
+            .medical-record-print .header h2 {
+                font-size: 18px;
+                margin: 5px 0;
+                color: #666;
+            }
+
+        .medical-record-print .info-section {
+            margin-bottom: 20px;
+        }
+
+        .medical-record-print .info-row {
+            display: flex;
+            margin-bottom: 10px;
+        }
+
+        .medical-record-print .info-label {
+            font-weight: bold;
+            min-width: 120px;
+            color: #333;
+        }
+
+        .medical-record-print .info-value {
+            flex: 1;
+            color: #555;
+        }
+
+        .medical-record-print .content-section {
+            margin-bottom: 15px;
+        }
+
+            .medical-record-print .content-section h3 {
+                font-size: 16px;
+                font-weight: bold;
+                color: #333;
+                border-bottom: 1px solid #ddd;
+                padding-bottom: 5px;
+                margin-bottom: 10px;
+            }
+
+        .medical-record-print .footer {
+            margin-top: 40px;
+            text-align: right;
+        }
+
+        .medical-record-print .signature {
+            margin-top: 20px;
+            text-align: center;
+        }
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script>
+        // Hàm in bệnh án
+        function printMedicalRecord(medicalRecordId) {
+            // Gọi API để lấy thông tin bệnh án
+            fetch(`/MedicalRecord/GetMedicalRecordForPrint/${medicalRecordId}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        // Tạo nội dung HTML cho bệnh án
+                        const printContent = generateMedicalRecordHTML(data.medicalRecord);
+                        document.getElementById('printContent').innerHTML = printContent;
+
+                        // Hiển thị modal
+                        const printModal = new bootstrap.Modal(document.getElementById('printModal'));
+                        printModal.show();
+                    } else {
+                        alert('Không thể tải thông tin bệnh án');
+                    }
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('Có lỗi xảy ra khi tải thông tin bệnh án');
+                });
+        }
+
+        // Hàm tải xuống bệnh án
+        function downloadMedicalRecord(medicalRecordId) {
+            fetch(`/MedicalRecord/GetMedicalRecordForPrint/${medicalRecordId}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        const printContent = generateMedicalRecordHTML(data.medicalRecord);
+                        document.getElementById('printContent').innerHTML = printContent;
+
+                        // Hiển thị modal và tự động tải PDF
+                        const printModal = new bootstrap.Modal(document.getElementById('printModal'));
+                        printModal.show();
+
+                        // Tự động tải PDF sau 1 giây
+                        setTimeout(() => {
+                            downloadPDF();
+                        }, 1000);
+                    } else {
+                        alert('Không thể tải thông tin bệnh án');
+                    }
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('Có lỗi xảy ra khi tải thông tin bệnh án');
+                });
+        }
+
+        // Hàm tạo HTML cho bệnh án
+        function generateMedicalRecordHTML(record) {
+            return `
+                <div class="medical-record-print">
+                    <div class="header">
+                        <h1>BỆNH VIỆN ABC</h1>
+                        <h2>KHOA NỘI - PHÒNG KHÁM</h2>
+                        <p style="margin: 10px 0;">Địa chỉ: 123 Đường ABC, Quận 1, TP.HCM</p>
+                        <p style="margin: 0;">Điện thoại: 028-1234-5678</p>
+                    </div>
+
+                    <div style="text-align: center; margin: 20px 0;">
+                        <h2 style="font-size: 20px; font-weight: bold; color: #333;">BỆNH ÁN</h2>
+                    </div>
+
+                    <div class="info-section">
+                        <div class="info-row">
+                            <div class="info-label">Họ và tên:</div>
+                            <div class="info-value">${record.patient.fullName}</div>
+                        </div>
+                        
+                        <div class="info-row">
+                            <div class="info-label">Ngày khám:</div>
+                            <div class="info-value">${formatDate(record.booking.bookingDate)}</div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-label">Khung giờ:</div>
+                            <div class="info-value">${record.booking.schedule.timeSlot}</div>
+                        </div>
+                        
+                    </div>
+
+                    <div class="content-section">
+                        <h3>TRIỆU CHỨNG</h3>
+                        <p>${record.symptoms || 'Không có'}</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>CHẨN ĐOÁN</h3>
+                        <p style="font-weight: bold; color: #d63384;">${record.diagnosis}</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>KẾ HOẠCH ĐIỀU TRỊ</h3>
+                        <p>${record.treatmentPlan || 'Không có'}</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>THUỐC VÀ LIỀU DÙNG</h3>
+                        <div style="white-space: pre-line; background: #f8f9fa; padding: 15px; border-radius: 5px;">
+    ${record.medicines}
+                        </div>
+                    </div>
+
+                    ${record.notes ? `
+                    <div class="content-section">
+                        <h3>GHI CHÚ</h3>
+                        <p>${record.notes}</p>
+                    </div>
+                    ` : ''}
+
+                    <div class="footer">
+                        <p style="margin-bottom: 30px;">Ngày tạo: ${formatDateTime(record.createdAt)}</p>
+                        <div class="signature">
+                            <p style="font-weight: bold;">BÁC SĨ ĐIỀU TRỊ</p>
+                            <p style="margin-top: 60px; font-style: italic;">${record.booking.schedule.doctor.fullName}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Hàm tải PDF
+        function downloadPDF() {
+            const element = document.getElementById('printContent');
+            const opt = {
+                margin: 1,
+                filename: `benh-an-${Date.now()}.pdf`,
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2 },
+                jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' }
+            };
+
+            html2pdf().set(opt).from(element).save();
+        }
+
+        // Hàm format ngày
+        function formatDate(dateString) {
+            const date = new Date(dateString);
+            return date.toLocaleDateString('vi-VN');
+        }
+
+        // Hàm format ngày giờ
+        function formatDateTime(dateString) {
+            const date = new Date(dateString);
+            return date.toLocaleString('vi-VN');
+        }
+</script>

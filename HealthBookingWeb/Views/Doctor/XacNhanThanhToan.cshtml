@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Xác nhận và thanh toán";
+    var schedule = ViewBag.Schedule as Schedule;
+    var user = ViewBag.User as User;
+    var type = ViewBag.AppointmentType as string;
+}
+
+<div class="container mt-5">
+    <h3 class="fw-bold mb-4">💳 Xác nhận đặt lịch & thanh toán</h3>
+
+    <div class="mb-4">
+        <h5>👩‍⚕️ Bác sĩ: @schedule?.Doctor?.User?.FullName</h5>
+        <p><strong>Chuyên khoa:</strong> @schedule?.Doctor?.Specialty?.Name</p>
+        <p><strong>Ngày khám:</strong> @schedule?.Date.ToString("dd/MM/yyyy")</p>
+        <p><strong>Giờ:</strong> @schedule?.TimeSlot</p>
+        <p><strong>Hình thức:</strong> @type</p>
+        <p><strong>Bệnh nhân:</strong> @user?.FullName</p>
+        <p><strong>Phí khám:</strong> @string.Format("{0:N0}", schedule?.Doctor?.ExaminationFee) VND</p>
+    </div>
+
+
+    <form method="post" asp-action="ThanhToan" asp-controller="Doctor">
+        <input type="hidden" name="scheduleId" value="@ViewBag.Schedule.ScheduleId" />
+        <input type="hidden" name="appointmentType" value="@ViewBag.AppointmentType" />
+
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="paymentMethod" value="Cash" checked />
+            <label class="form-check-label">💵 Thanh toán trực tiếp</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="paymentMethod" value="VNPAY" />
+            <label class="form-check-label">🧾 Thanh toán qua VNPAY</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 mt-3">
+            ✅ Xác nhận & thanh toán
+        </button>
+    </form>
+
+
+</div>
